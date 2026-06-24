@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-24
+- Aligned dusk time range in season name logic and ensured smooth dusk-to-night transition
 - Added subtle leaf sway animation to idle plants and fixed audio playback and module initialization errors.
 - Night mode now features a dark gradient sky with subtle twinkling stars, honoring reduced motion preferences
 - Added dynamic ambient sound variations that respond to weather, respecting user sound toggle and reduced‑motion preferences.
