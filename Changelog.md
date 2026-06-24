@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-24
+- Added a subtle morning greeting overlay with a seasonal poem that appears after a night cycle.
 
 - Bloom animations now instantly display final state for users who prefer reduced motion, preserving visual order without layout shifts
 
