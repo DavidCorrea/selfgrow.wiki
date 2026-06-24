@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-24
+- Added gentle pollen particles that drift from blooming flowers
 - Added night-time sleep mode with dimming overlay, slower growth timers, and twinkling stars canvas
 - Introduced a dismissible weekly reflection card in the journal that appears after seven visits in a week, summarizing garden growth.
 - Added a subtle morning greeting overlay with a seasonal poem that appears after a night cycle.
