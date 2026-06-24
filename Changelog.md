@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-06-24
+
+- Bloom animations now instantly display final state for users who prefer reduced motion, preserving visual order without layout shifts
+
 ## 2026-06-23
 
 - **Fixed missing flower visibility on restored tiles (closes #21)**: Added explicit styling to ensure the `.tile-flower` element becomes visible when a tile is restored from saved state, preventing empty soil appearance despite bloom counts.
