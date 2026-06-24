@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-24
+- Introduced a 5‑minute meditation timer that appears as a translucent overlay after the morning greeting, with start/pause/dismiss controls and a calming chime on completion.
 - Aligned dusk time range in season name logic and ensured smooth dusk-to-night transition
 - Added subtle leaf sway animation to idle plants and fixed audio playback and module initialization errors.
 - Night mode now features a dark gradient sky with subtle twinkling stars, honoring reduced motion preferences
