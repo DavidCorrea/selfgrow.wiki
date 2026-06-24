@@ -20,6 +20,8 @@
 
 - **Inclusive experience**: All animations respect users' reduced‑motion preferences and provide accessible alternatives, ensuring the garden remains calm and welcoming for everyone.
 
+- **Rituals nurture mindfulness**: Recurring, gentle moments like morning greetings and weekly reflections create a quiet rhythm, inviting the gardener to pause, breathe, and feel a deeper connection with the living garden.
+
 ## Direction
 
 The app starts simple — a seed that blooms — and grows into a richer experience:
