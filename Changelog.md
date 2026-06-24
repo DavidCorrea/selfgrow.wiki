@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-24
+- Night mode now features a dark gradient sky with subtle twinkling stars, honoring reduced motion preferences
 - Added dynamic ambient sound variations that respond to weather, respecting user sound toggle and reduced‑motion preferences.
 - Added gentle pollen particles that drift from blooming flowers
 - Added night-time sleep mode with dimming overlay, slower growth timers, and twinkling stars canvas
