@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-25
+- Added working click handlers and ARIA support for Journal button and Ambient Sound toggle in the top‑bar.
 - Adjusted layout of Seasonal Mode, Reduced Motion, Ambient Sound toggles and Journal button to prevent overlap on desktop view.
 - Ambient nature sounds now play in the background with a toggle, persisting the setting and disabling when reduced motion is enabled.
 - Added reduced‑motion toggle that respects system preference and applies a global reduced‑motion class.
