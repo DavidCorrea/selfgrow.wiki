@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-25
+- Creatures now seek flowers, linger, and boost plant growth via pollination
 - Added an embedded breathing sound to the Pause & Breathe overlay to avoid external loading issues.
 - Introduced gentle sunrise and sunset lighting overlay synchronized with weather cycles
 - Added wandering creature entities that persist across visits, enhancing garden liveliness.
