@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-25
+- Added reduced‑motion toggle that respects system preference and applies a global reduced‑motion class.
 - Added a reduced-motion toggle that disables animations and transitions for a calmer experience.
 - Garden now occupies full screen, removing margins and adapting UI for fullscreen use.
 - Introduced an on-screen journal panel to record and view garden events with timestamps.
