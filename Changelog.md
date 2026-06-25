@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-25
+- Ambient nature sounds now play in the background with a toggle, persisting the setting and disabling when reduced motion is enabled.
 - Added reduced‑motion toggle that respects system preference and applies a global reduced‑motion class.
 - Added a reduced-motion toggle that disables animations and transitions for a calmer experience.
 - Garden now occupies full screen, removing margins and adapting UI for fullscreen use.
