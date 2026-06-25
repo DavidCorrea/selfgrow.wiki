@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-25
+- Introduced gentle sunrise and sunset lighting overlay synchronized with weather cycles
 - Added wandering creature entities that persist across visits, enhancing garden liveliness.
 - Introduced a timer‑based agent that periodically adds gentle, fading plant elements to the garden.
 - Introduced subtle weather cycles (clear, mist, rain, sun) with background color transitions and lightweight particle effects.
