@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-25
+- Season toggle now properly resumes season updates after being turned back on.
 - Creatures now seek flowers, linger, and boost plant growth via pollination
 - Added an embedded breathing sound to the Pause & Breathe overlay to avoid external loading issues.
 - Introduced gentle sunrise and sunset lighting overlay synchronized with weather cycles
