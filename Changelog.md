@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-25
+- Garden now occupies full screen, removing margins and adapting UI for fullscreen use.
 - Introduced an on-screen journal panel to record and view garden events with timestamps.
 - Season toggle now properly resumes season updates after being turned back on.
 - Creatures now seek flowers, linger, and boost plant growth via pollination
