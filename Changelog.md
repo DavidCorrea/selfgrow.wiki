@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-26
+- Implemented custom button styles with soft colors, rounded corners, and subtle easing for the top bar and pause overlay.
 
 - Improved readability by updating typography to use a system UI font stack with fallback to Georgia, set base font size to 16px and line-height to 1.5.
 
