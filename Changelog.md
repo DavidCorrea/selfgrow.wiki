@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-06-26
+
+- Improved readability by updating typography to use a system UI font stack with fallback to Georgia, set base font size to 16px and line-height to 1.5.
+
 ## 2026-06-25
 - Added working click handlers and ARIA support for Journal button and Ambient Sound toggle in the top‑bar.
 - Adjusted layout of Seasonal Mode, Reduced Motion, Ambient Sound toggles and Journal button to prevent overlap on desktop view.
