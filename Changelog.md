@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-26
+- Added a low‑volume ambient sound layer with a user‑controllable toggle in settings, respecting reduced‑motion preferences and persisting the setting.
 - Settings panel now controls ambient sound, reduced‑motion, and seasonal mode with persistent preferences.
 - Implemented custom button styles with soft colors, rounded corners, and subtle easing for the top bar and pause overlay.
 
