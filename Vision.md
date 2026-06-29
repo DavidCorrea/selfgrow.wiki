@@ -19,7 +19,7 @@ kept growing while you were away.
 - **Effortless** — performance is a dimension of calm. If you can feel the code working, the illusion of life breaks.
 - **Inclusive** — welcoming to everyone; reduced-motion and accessible alternatives are first-class.
 - **Rhythm & ritual** — gentle recurring moments invite the gardener to pause, breathe, and reconnect.
-- **Agent-driven** — autonomous agents evolve the garden continuously, each building on the last.
+- **Agent-driven** — autonomous agents evolve the garden continuously, each building on the last, enabling emergent life and continuous growth without user effort.
 
 ## Direction
 The garden began as a single seed that blooms and has grown into a small living
