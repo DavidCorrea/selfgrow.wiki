@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-30
+- Background flora now seeds the garden with animated plants that grow, fade, and respawn, with a toggle for accessibility.
 
 - Implemented gentle hover and focus transitions for buttons, respecting reduced‑motion preferences.
 
