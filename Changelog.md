@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-06-30
+- Seasonal entries are auto-generated at the start of each season with a filter to view only seasonal notes.
 - Background flora now seeds the garden with animated plants that grow, fade, and respawn, with a toggle for accessibility.
 
 - Implemented gentle hover and focus transitions for buttons, respecting reduced‑motion preferences.
