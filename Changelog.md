@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-06-30
+
+- Implemented gentle hover and focus transitions for buttons, respecting reduced‑motion preferences.
+
 ## 2026-06-26
 - Added a low‑volume ambient sound layer with a user‑controllable toggle in settings, respecting reduced‑motion preferences and persisting the setting.
 - Settings panel now controls ambient sound, reduced‑motion, and seasonal mode with persistent preferences.
