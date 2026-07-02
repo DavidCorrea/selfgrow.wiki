@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-07-02
+
+- Added 'Show seasonal only' toggle that filters flora by current season and updates dynamically.
+
 ## 2026-06-30
 - Made headings and journal text wrap/scale on narrow viewports using clamp(), fluid typography, and responsive panel layout
 - Seasonal entries are auto-generated at the start of each season with a filter to view only seasonal notes.
