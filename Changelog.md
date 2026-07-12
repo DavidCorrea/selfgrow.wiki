@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-07-12
+
+- Introduced a slow, night-time wandering moth that appears after sunset, fades at sunrise, respects reduced‑motion settings, and animates smoothly.
+
 ## 2026-07-02
 
 - Added 'Show seasonal only' toggle that filters flora by current season and updates dynamically.
