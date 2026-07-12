@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-07-12
+- Fixed duplicate wind.js inclusion to prevent double animation loops and ensure proper subtle wind effect on foliage.
 
 - Introduced a slow, night-time wandering moth that appears after sunset, fades at sunrise, respects reduced‑motion settings, and animates smoothly.
 
