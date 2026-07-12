@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-07-12
+- Night-time firefly agents now appear after sunset, emit a pulsating glow, move slowly, and play a faint chirp when ambient sound is enabled.
 - Fixed duplicate wind.js inclusion to prevent double animation loops and ensure proper subtle wind effect on foliage.
 
 - Introduced a slow, night-time wandering moth that appears after sunset, fades at sunrise, respects reduced‑motion settings, and animates smoothly.
