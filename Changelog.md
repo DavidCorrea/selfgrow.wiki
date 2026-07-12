@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-07-12
+- Introduced accessible live region to announce autonomous garden events for screen‑reader users.
 - Settings panel now saves reduced‑motion, ambient sound, and seasonal filter preferences to localStorage and shows a confirmation toast
 - Daily reflection prompts are now loaded asynchronously and displayed in the journal
 - Night-time firefly agents now appear after sunset, emit a pulsating glow, move slowly, and play a faint chirp when ambient sound is enabled.
