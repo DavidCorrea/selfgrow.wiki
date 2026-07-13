@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-07-13
+
+- Save Settings button now shares margin, padding, and visual style with other UI buttons, ensuring consistent alignment.
+
 ## 2026-07-12
 - Shows a non-intrusive day counter in the top-left of the garden, updating automatically with the seasonal cycle.
 - Introduced accessible live region to announce autonomous garden events for screen‑reader users.
