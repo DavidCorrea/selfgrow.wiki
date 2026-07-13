@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-07-13
+- All interactive buttons now have consistent horizontal and vertical margins for a calmer visual rhythm
 - Primary Save buttons now appear with higher contrast and larger font, while secondary actions like Dismiss are styled muted, improving visual hierarchy.
 - Responsive layout updates prevent horizontal scrolling on screens ≤ 480 px and ensure the control bar is fully visible.
 
