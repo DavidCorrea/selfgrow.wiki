@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-07-13
+- Responsive layout updates prevent horizontal scrolling on screens ≤ 480 px and ensure the control bar is fully visible.
 
 - Save Settings button now shares margin, padding, and visual style with other UI buttons, ensuring consistent alignment.
 
