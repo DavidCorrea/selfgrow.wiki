@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-07-19
+
+- Added a settings button that opens a sliding panel from the bottom with controls, respecting reduced motion.
+
 ## 2026-07-13
 - All interactive buttons now have consistent horizontal and vertical margins for a calmer visual rhythm
 - Primary Save buttons now appear with higher contrast and larger font, while secondary actions like Dismiss are styled muted, improving visual hierarchy.
