@@ -1,9 +1,8 @@
 # The Story So Far
 
-The guide has been started but nothing has been grown in it yet. There are no
-specimens on the page, no rules written beside them, and the changelog this story
-gets written from is still a single blank line.
+Nothing has been built yet. There is no language, no interpreter, and no page —
+only an empty file and a description of what must be true of whatever fills it.
 
-This page is written by the Scribe from that changelog, so it fills itself in as
-specimens arrive. Until the first seed is planted there is nothing to tell —
-which is, for a guide to things that grow themselves, a fair place to begin.
+This page is written by the Scribe from the changelog, so it fills itself in as
+capabilities arrive. For a language that starts out unable to do anything at all,
+having nothing to say is the honest beginning.
