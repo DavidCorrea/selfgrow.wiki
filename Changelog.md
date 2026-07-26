@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-07-26
+- Added execution timeout guard to the runtime core (closes #158)
 
 - Fix skip link focus ring visibility on keyboard focus; skip link now shows focus outline and transfers focus to editor correctly
 
