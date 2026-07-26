@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-07-26
+- Implemented selfgrow language runtime core in docs/lang/run.js with a recursive-descent parser, AST evaluator with step-count timeout for infinite loop detection, built-in function injection into the evaluation environment, function definition propagation to outer scope, and fn-expression lambda support.
 - Added execution timeout guard to the runtime core (closes #158)
 
 - Fix skip link focus ring visibility on keyboard focus; skip link now shows focus outline and transfers focus to editor correctly
