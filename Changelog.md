@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-07-26
+
+- Fix skip link focus ring visibility on keyboard focus; skip link now shows focus outline and transfers focus to editor correctly
+
 ## 2026-07-25
 - Added Enter/Shift+Enter, Escape, and Tab keyboard shortcuts in editor; output announced via aria-live; Run/Clear buttons accessible with aria-keyshortcuts; error-safe handlers ready for runtime integration
 
