@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-07-27
+- Added the arithmetic capability (docs/capabilities/arithmetic.js) as the first self-registering capability for the selfgrow language — supports numbers and four binary operators (+, -, *, /) with correct precedence, along with property-based checks for commutativity and associativity.
 
 - Implemented the capability registry system with dynamic bootstrap: run() now uses top-level await to preload all capabilities at module import time (making it synchronous), manifest.js and index.js now conform to the capability contract with meta.name, examples, register(), and checkProperties(), print.js gains checkProperties() to validate its examples, and the print() builtin now returns correct string results instead of [object Promise].
 
