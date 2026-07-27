@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-07-27
+
+- Implemented the capability registry system with dynamic bootstrap: run() now uses top-level await to preload all capabilities at module import time (making it synchronous), manifest.js and index.js now conform to the capability contract with meta.name, examples, register(), and checkProperties(), print.js gains checkProperties() to validate its examples, and the print() builtin now returns correct string results instead of [object Promise].
+
 ## 2026-07-26
 - Structured error types with location info: removed dead run.js import in main thread, and fixed worker error handler to terminate crashed workers and clear the reference so subsequent runs work correctly.
 - Implemented selfgrow language runtime core in docs/lang/run.js with a recursive-descent parser, AST evaluator with step-count timeout for infinite loop detection, built-in function injection into the evaluation environment, function definition propagation to outer scope, and fn-expression lambda support.
