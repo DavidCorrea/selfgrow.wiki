@@ -1,0 +1,7 @@
+# Request Budget
+
+Real OpenRouter requests (one per agent turn) spent per UTC day, by every agent in the pipeline. The account's cap is 1000/day and resets at 00:00 UTC.
+
+Written by the agents as they run — edit it only to correct a bad number.
+
+- 2026-07-27: 600
