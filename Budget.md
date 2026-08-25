@@ -4,6 +4,7 @@ Real OpenRouter requests (one per agent turn) spent per UTC day, by every agent 
 
 Written by the agents as they run — edit it only to correct a bad number.
 
+- 2026-08-25: 6
 - 2026-08-24: 939
 - 2026-08-23: 384
 - 2026-08-22: 61
