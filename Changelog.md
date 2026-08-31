@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-08-31
+- Returning visitors now see a time-aware greeting acknowledging their absence — short absences note the garden quietly continued, long absences show how many seasons passed.
 - Fixed Spring seasonal description to include 'new growth', meeting acceptance criteria
 - Time-of-day descriptions now correctly replace contexts on phase transitions and compose cleanly with weather descriptions without duplication.
 
