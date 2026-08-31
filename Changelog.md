@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-08-31
+- Firefly glow now responds to weather — dimmer during Overcast (60%) and Light Drizzle (40%) nights, with smooth transitions on weather change.
 - Skip-to-garden-state link now scrolls the state panel into view on mobile; visible focus outline on both desktop and mobile
 - Returning visitors now see a time-aware greeting acknowledging their absence — short absences note the garden quietly continued, long absences show how many seasons passed.
 - Fixed Spring seasonal description to include 'new growth', meeting acceptance criteria
