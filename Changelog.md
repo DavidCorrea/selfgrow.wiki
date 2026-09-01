@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-01
+- Fixed: Firefly seasonal variation selftest now correctly tests at full Summer glow during weather checks
 
 - Butterfly activity now responds to seasonal cycle: wider/faster in Spring/Summer, slower in Autumn, semi-dormant in Winter, with smooth exponential lerp between seasons.
 
