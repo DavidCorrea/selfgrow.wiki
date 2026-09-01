@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-01
+- Butterfly flight path is now subtly nudged by the same wind that ruffles the ground, drifting up to ±0.05 units from its orbit in proportion to local displacement, with zero nudge during pauses and when reduced-motion is active.
 - Ambient audio now responds to seasons: spring brings a lighter breeze (filter ~300Hz), summer a warmer wind (~450Hz), autumn a rustling wind with boosted rain, winter a hushed near-stillness (~60Hz). Season composes on top of time-of-day and weather, mirroring description composition.
 - Fixed: Firefly seasonal variation selftest now correctly tests at full Summer glow during weather checks
 
