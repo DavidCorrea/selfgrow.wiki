@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-01
+- Ambient audio now responds to seasons: spring brings a lighter breeze (filter ~300Hz), summer a warmer wind (~450Hz), autumn a rustling wind with boosted rain, winter a hushed near-stillness (~60Hz). Season composes on top of time-of-day and weather, mirroring description composition.
 - Fixed: Firefly seasonal variation selftest now correctly tests at full Summer glow during weather checks
 
 - Butterfly activity now responds to seasonal cycle: wider/faster in Spring/Summer, slower in Autumn, semi-dormant in Winter, with smooth exponential lerp between seasons.
