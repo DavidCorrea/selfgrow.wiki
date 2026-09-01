@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-01
+
+- Butterfly activity now responds to seasonal cycle: wider/faster in Spring/Summer, slower in Autumn, semi-dormant in Winter, with smooth exponential lerp between seasons.
+
 ## 2026-08-31
 - Firefly glow now responds to weather — dimmer during Overcast (60%) and Light Drizzle (40%) nights, with smooth transitions on weather change.
 - Skip-to-garden-state link now scrolls the state panel into view on mobile; visible focus outline on both desktop and mobile
