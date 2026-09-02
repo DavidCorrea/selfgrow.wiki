@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-02
+- Garden now softly acknowledges your presence: after a quiet pause, a calm sentence appears when you next move the camera — once per minute at most, gently, without fanfare.
 - Plant now visible from first frame (minimum scale 0.15, stem width ≥0.004 units) and reaches full size in 18s — reaches 0.5 scale within 3s, eliminating the initial 'visual void'
 - Garden scene remains clearly visible at all time+weather combinations — Night+Overcast illumination raised from ~0.14 to ~0.32 while preserving Midday+Clear appearance unchanged.
 - Shadows very gently creep across the ground during daytime — a barely-perceptible sinusoidal drift of the sunlight position (±0.3 units, ~60s period) that gives a sense of time passing even between main cycle transitions.
