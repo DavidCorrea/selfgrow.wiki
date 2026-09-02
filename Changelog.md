@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-02
+- Shadows very gently creep across the ground during daytime — a barely-perceptible sinusoidal drift of the sunlight position (±0.3 units, ~60s period) that gives a sense of time passing even between main cycle transitions.
 
 - Fireflies now emerge upward from leaf height at dusk and return at dawn, with smooth ease-in-out animation.
 
