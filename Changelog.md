@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-02
+
+- Fireflies now emerge upward from leaf height at dusk and return at dawn, with smooth ease-in-out animation.
+
 ## 2026-09-01
 - Ground darkens subtly during Light Drizzle, recovering smoothly over ~30s after drizzle ends, composing correctly with seasonal colour and winter legacy.
 - Butterfly flight path is now subtly nudged by the same wind that ruffles the ground, drifting up to ±0.05 units from its orbit in proportion to local displacement, with zero nudge during pauses and when reduced-motion is active.
