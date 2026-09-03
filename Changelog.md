@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-03
+
+- Plants now lean subtly toward the sun during daytime, relaxing back to upright at night — a slow botanical motion of ±8° max tilt with ~30s relaxation.
+
 ## 2026-09-02
 - Garden now softly acknowledges your presence: after a quiet pause, a calm sentence appears when you next move the camera — once per minute at most, gently, without fanfare.
 - Plant now visible from first frame (minimum scale 0.15, stem width ≥0.004 units) and reaches full size in 18s — reaches 0.5 scale within 3s, eliminating the initial 'visual void'
