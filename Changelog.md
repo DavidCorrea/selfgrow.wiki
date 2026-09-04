@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-04
+- Shared prefers-reduced-motion detection extracted into motion.js — six modules now import from one source instead of creating their own MediaQueryList listeners.
 - Butterfly briefly speeds up (1.2× for 2s) when you move the camera, with a 10s cooldown, respecting prefers-reduced-motion
 - Butterfly occasionally lands on a leaf to rest between flights, adding moments of stillness to the garden
 - Returning visitor greeting now references specific changes: new plant growth, season shifts, flower blooms and fades detected since last visit.
