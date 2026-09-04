@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-04
+- Ground-darkening and leaf-wetness self-tests now assert real runtime values from the weather cycle and materials, instead of checking hardcoded constants against themselves.
 - Weather cycle now adjusts phase durations per season: Winter is overcast ≥60% of the time, Summer is clear ≥50%, and Spring has at least 1.5× more Light Drizzle than Summer.
 
 - Flowers now respond to weather: petals partially close and tilt down during Light Drizzle, reopen during Clear, with smooth 5s transitions and weather-aware descriptions.
