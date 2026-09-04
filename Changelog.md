@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-04
+- Butterfly briefly speeds up (1.2× for 2s) when you move the camera, with a 10s cooldown, respecting prefers-reduced-motion
 - Butterfly occasionally lands on a leaf to rest between flights, adding moments of stillness to the garden
 - Returning visitor greeting now references specific changes: new plant growth, season shifts, flower blooms and fades detected since last visit.
 - Ground-darkening and leaf-wetness self-tests now assert real runtime values from the weather cycle and materials, instead of checking hardcoded constants against themselves.
