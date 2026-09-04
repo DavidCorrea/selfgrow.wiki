@@ -1,36 +1,9 @@
-# Request Budget
+# Request Budget (retired)
 
-Real OpenRouter requests (one per agent turn) spent per UTC day, by every agent in the pipeline. The account's cap is 1000/day and resets at 00:00 UTC.
+This page recorded real OpenRouter requests spent per UTC day. Nothing writes to it any more.
 
-Written by the agents as they run — edit it only to correct a bad number.
+Spend is no longer predicted from inside the pipeline. Every request-counting mechanism existed to guess the account's remaining balance, and the guess was the fragile part — the day's real ceiling was a sum of numbers set by hand in eight workflow files, and a normal Monday authorised 1450 requests against a 1000/day account. It is now bounded where it can actually be enforced: **the balance on the OpenRouter key**. A refusal comes back as an error, `isDailyQuotaExhausted` recognises it, and the model chain stops.
 
-- 2026-09-01: 265
-- 2026-08-31: 566
-- 2026-08-30: 875
-- 2026-08-29: 881
-- 2026-08-28: 613
-- 2026-08-27: 901
-- 2026-08-26: 757
-- 2026-08-25: 450
-- 2026-08-24: 939
-- 2026-08-23: 384
-- 2026-08-22: 61
-- 2026-08-21: 194
-- 2026-08-20: 2
-- 2026-08-19: 2
-- 2026-08-18: 38
-- 2026-08-17: 416
-- 2026-08-16: 408
-- 2026-08-15: 392
-- 2026-08-14: 230
-- 2026-08-13: 203
-- 2026-08-12: 153
-- 2026-08-11: 52
-- 2026-08-10: 35
-- 2026-08-09: 126
-- 2026-08-08: 137
-- 2026-08-07: 4
-- 2026-08-06: 140
-- 2026-08-05: 160
-- 2026-08-04: 723
-- 2026-08-03: 587
+See the decision: **[Spend is capped on the OpenRouter key, not predicted in the pipeline](../discussions/categories/decisions)**.
+
+_Retired 2026-09-04. The figures the ledger last recorded are kept below only as history._
