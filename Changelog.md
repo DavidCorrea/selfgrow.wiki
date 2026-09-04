@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-04
+- Returning visitor greeting now references specific changes: new plant growth, season shifts, flower blooms and fades detected since last visit.
 - Ground-darkening and leaf-wetness self-tests now assert real runtime values from the weather cycle and materials, instead of checking hardcoded constants against themselves.
 - Weather cycle now adjusts phase durations per season: Winter is overcast ≥60% of the time, Summer is clear ≥50%, and Spring has at least 1.5× more Light Drizzle than Summer.
 
