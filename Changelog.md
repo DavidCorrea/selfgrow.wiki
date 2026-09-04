@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-04
+
+- Flowers now respond to weather: petals partially close and tilt down during Light Drizzle, reopen during Clear, with smooth 5s transitions and weather-aware descriptions.
+
 ## 2026-09-03
 
 - Plants now lean subtly toward the sun during daytime, relaxing back to upright at night — a slow botanical motion of ±8° max tilt with ~30s relaxation.
