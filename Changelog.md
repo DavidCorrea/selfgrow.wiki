@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-05
+- Garden description now rotates through 2–3 variant phrasings per time/weather/season context when state holds steady for 30+ seconds, making the garden feel less scripted.
 - Firefly glow pulses now decay correctly even when butterfly hovers nearby — each firefly flashes once per pass, then fades over 1.5–2s
 - Acknowledgment section now shows a welcome or returning-visitor greeting on page load, plus a quiet presence-acknowledging phrase every 30-60 seconds during idle sessions.
 
