@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-05
+- Acknowledgment section now shows a welcome or returning-visitor greeting on page load, plus a quiet presence-acknowledging phrase every 30-60 seconds during idle sessions.
 
 - Raised minimum scene brightness: night sky lightened to 0x141e3a, ambient floor 0.25, hemi floor 0.18, fill floor 0.15 so plants stay clearly visible even during Night/Overcast/Drizzle.
 
