@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-05
+
+- Raised minimum scene brightness: night sky lightened to 0x141e3a, ambient floor 0.25, hemi floor 0.18, fill floor 0.15 so plants stay clearly visible even during Night/Overcast/Drizzle.
+
 ## 2026-09-04
 - Shared prefers-reduced-motion detection extracted into motion.js — six modules now import from one source instead of creating their own MediaQueryList listeners.
 - Butterfly briefly speeds up (1.2× for 2s) when you move the camera, with a 10s cooldown, respecting prefers-reduced-motion
