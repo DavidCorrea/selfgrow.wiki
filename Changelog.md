@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-06
+- After Light Drizzle ends, tiny specular droplets linger on leaf tips and stem tops, fading from view over ~35 seconds to create a gradual drying transition
 - Fixed a bug where the garden description would incorrectly show 'fading' text while the central plant's flower was still in its bloom phase due to a missing break statement.
 - Firefly plant surface glow now properly testable — fixed settleGlow scope issue in selftest.
 - Skip-to-garden-state link now triggers a 1-second border highlight on the state panel header for visible focus confirmation on desktop, and scrolls the panel fully into view on mobile.
