@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-06
+- Leaf bends under butterfly weight with smooth 0.5s ease-in/out during rest, recovers on ascent, respects prefers-reduced-motion.
 - Firefly dot wind drift now correctly zero when swayMul=0, scales with multiplier, and respects reduced motion via state.reducedMotion.
 
 - Butterfly now stays visible during Night with orbit gently biased toward firefly glow clusters and speed reduced by ~20% within glow zones
