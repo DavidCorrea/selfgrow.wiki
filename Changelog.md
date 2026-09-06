@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-06
+- Fallen leaves decomposing over winter now darken the soil beneath them, with the nearest plant displaying a subtly richer green colour during early spring as a seasonal after-effect.
 - After Light Drizzle ends, tiny specular droplets linger on leaf tips and stem tops, fading from view over ~35 seconds to create a gradual drying transition
 - Fixed a bug where the garden description would incorrectly show 'fading' text while the central plant's flower was still in its bloom phase due to a missing break statement.
 - Firefly plant surface glow now properly testable — fixed settleGlow scope issue in selftest.
