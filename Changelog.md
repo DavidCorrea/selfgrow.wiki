@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-06
+- Firefly dot wind drift now correctly zero when swayMul=0, scales with multiplier, and respects reduced motion via state.reducedMotion.
 
 - Butterfly now stays visible during Night with orbit gently biased toward firefly glow clusters and speed reduced by ~20% within glow zones
 
