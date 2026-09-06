@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-06
+
+- Butterfly now stays visible during Night with orbit gently biased toward firefly glow clusters and speed reduced by ~20% within glow zones
+
 ## 2026-09-05
 - Garden description now rotates through 2–3 variant phrasings per time/weather/season context when state holds steady for 30+ seconds, making the garden feel less scripted.
 - Firefly glow pulses now decay correctly even when butterfly hovers nearby — each firefly flashes once per pass, then fades over 1.5–2s
