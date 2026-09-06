@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-06
+- Garden description now dynamically acknowledges butterfly near firefly glow zones during Night phase with proximity-aware variant sentences, cycling every 30 seconds. No interaction text appears when butterfly is far from fireflies or during daytime.
 - Leaf bends under butterfly weight with smooth 0.5s ease-in/out during rest, recovers on ascent, respects prefers-reduced-motion.
 - Firefly dot wind drift now correctly zero when swayMul=0, scales with multiplier, and respects reduced motion via state.reducedMotion.
 
