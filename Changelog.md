@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-07
+- Ground seeds now germinate into tiny visible green sprouts during spring, visible through summer, fading in autumn — completing the seed-to-seedling lifecycle
 
 - Seeds from pollinated flowers now drop to the ground near the parent plant, persist through autumn/winter with slight darkening in winter, vanish after spring's first 30%, and respond to ground ripple drift while respecting prefers-reduced-motion.
 
