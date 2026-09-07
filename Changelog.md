@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-07
+
+- Seeds from pollinated flowers now drop to the ground near the parent plant, persist through autumn/winter with slight darkening in winter, vanish after spring's first 30%, and respond to ground ripple drift while respecting prefers-reduced-motion.
+
 ## 2026-09-06
 - Fixed firefly seasonal ramp: Winter now correctly shows 0 fireflies instead of 6, resolves falsy-zero bug in getRampVisibleCount state accessor
 - Fallen leaves decomposing over winter now darken the soil beneath them, with the nearest plant displaying a subtly richer green colour during early spring as a seasonal after-effect.
