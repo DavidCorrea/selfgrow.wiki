@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-08
+- Butterfly now brushes past plant leaves during flight, causing a brief subtle leaf tremble that respects prefers-reduced-motion.
 - Butterfly flies lower during Overcast weather, easing to ~40% reduced altitude over 3s with matching GROWING description.
 - Butterfly flight path drifts toward germinated sprouts in spring; garden description notes the butterfly's curiosity.
 
