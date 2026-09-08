@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-08
+
+- GROWING section now appears before Plot in the state panel, and mobile panel height increased to 48% of viewport height, ensuring the garden's growth narrative is always visible without scrolling.
+
 ## 2026-09-07
 - Ground seeds now germinate into tiny visible green sprouts during spring, visible through summer, fading in autumn — completing the seed-to-seedling lifecycle
 
