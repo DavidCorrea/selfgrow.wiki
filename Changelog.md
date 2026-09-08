@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-08
+- Sprouts develop a second visible leaf pair after surviving through summer, with leaf generation count persisted across seasonal cycles and visits.
 - Butterfly now brushes past plant leaves during flight, causing a brief subtle leaf tremble that respects prefers-reduced-motion.
 - Butterfly flies lower during Overcast weather, easing to ~40% reduced altitude over 3s with matching GROWING description.
 - Butterfly flight path drifts toward germinated sprouts in spring; garden description notes the butterfly's curiosity.
