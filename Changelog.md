@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-08
+- Firefly pulse rhythms now subtly synchronize among nearby fireflies within 0.15 units, with slight organic imperfection (±0.15 rad residual), diverging back to independence when separated beyond 0.25 units
 - Sprouts develop a second visible leaf pair after surviving through summer, with leaf generation count persisted across seasonal cycles and visits.
 - Butterfly now brushes past plant leaves during flight, causing a brief subtle leaf tremble that respects prefers-reduced-motion.
 - Butterfly flies lower during Overcast weather, easing to ~40% reduced altitude over 3s with matching GROWING description.
