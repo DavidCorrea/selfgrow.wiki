@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-08
+- Butterfly flies lower during Overcast weather, easing to ~40% reduced altitude over 3s with matching GROWING description.
 - Butterfly flight path drifts toward germinated sprouts in spring; garden description notes the butterfly's curiosity.
 
 - GROWING section now appears before Plot in the state panel, and mobile panel height increased to 48% of viewport height, ensuring the garden's growth narrative is always visible without scrolling.
