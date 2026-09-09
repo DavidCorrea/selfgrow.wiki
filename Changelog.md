@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-09
+
+- Added nocturnal cricket chirp audio layer that activates during Night phase and scales chirp frequency/density with firefly visible count — dense summer fireflies produce richer cricket sound, autumn produces thinner sound, winter is silent; respects prefers-reduced-motion.
+
 ## 2026-09-08
 - Firefly pulse rhythms now subtly synchronize among nearby fireflies within 0.15 units, with slight organic imperfection (±0.15 rad residual), diverging back to independence when separated beyond 0.25 units
 - Sprouts develop a second visible leaf pair after surviving through summer, with leaf generation count persisted across seasonal cycles and visits.
