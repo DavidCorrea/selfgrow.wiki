@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-09
+- Firefly glow subtly intensifies near germinated sprouts during Night phase in Spring, with a smooth distance-based decay that is disabled under prefers-reduced-motion.
 
 - Added nocturnal cricket chirp audio layer that activates during Night phase and scales chirp frequency/density with firefly visible count — dense summer fireflies produce richer cricket sound, autumn produces thinner sound, winter is silent; respects prefers-reduced-motion.
 
