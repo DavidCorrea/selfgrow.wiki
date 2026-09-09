@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-09
+- Added gentle weather-veiled distance fog whose colour tracks the sky tint and whose density eases with the weather phase — imperceptible on Clear, softening the horizon under Overcast, veiling the mid-ground in Light Drizzle (closes #654).
 - Butterfly orbit speed briefly reduces by ~15% when passing near synchronized firefly clusters during Night, deepening the butterfly↔firefly interaction with a subtle lingering effect.
 - Firefly glow subtly intensifies near germinated sprouts during Night phase in Spring, with a smooth distance-based decay that is disabled under prefers-reduced-motion.
 
