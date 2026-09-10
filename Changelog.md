@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-10
+- Plants now appear visibly botanical from first load — initial minimum scale raised from 0.15 to 0.35, and stem base radius increased from 0.028 to 0.036 (issue #661).
 - Removed the GridHelper wireframe and added an organic perimeter ring of grass tufts and moss hummocks around the garden plot, creating a natural garden-bed boundary.
 - Night phase keeps a minimum ambient brightness and a rich midnight sky so plants remain visible botanical silhouettes (closes #663).
 
