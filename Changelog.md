@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-10
+- Removed the GridHelper wireframe and added an organic perimeter ring of grass tufts and moss hummocks around the garden plot, creating a natural garden-bed boundary.
 - Night phase keeps a minimum ambient brightness and a rich midnight sky so plants remain visible botanical silhouettes (closes #663).
 
 - Gaze-driven visitation bloom: keeping the camera on a blooming plant for 15+ seconds gently opens its petals up to 25% more, easing back when you look away — the garden grows a little because you visited.
