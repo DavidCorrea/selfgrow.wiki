@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-10
+- Scattered 20-30 small stones and 10-15 subtle moss patches across the ground circle; fixed firefly pulse sync convergence by using two-pass simultaneous updates with self-excluded group averaging
 - Context phrase pools expanded: each season (spring/summer/autumn/winter), time-of-day (morning/midday/evening/night) and weather (clear/overcast/drizzle) phase now has 5 distinct variants, extending repeat-free window from ~90s to ~150s.
 - Plants now appear visibly botanical from first load — initial minimum scale raised from 0.15 to 0.35, and stem base radius increased from 0.028 to 0.036 (issue #661).
 - Removed the GridHelper wireframe and added an organic perimeter ring of grass tufts and moss hummocks around the garden plot, creating a natural garden-bed boundary.
