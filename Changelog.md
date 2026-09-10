@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-10
+
+- Gaze-driven visitation bloom: keeping the camera on a blooming plant for 15+ seconds gently opens its petals up to 25% more, easing back when you look away — the garden grows a little because you visited.
+
 ## 2026-09-09
 - Added gentle weather-veiled distance fog whose colour tracks the sky tint and whose density eases with the weather phase — imperceptible on Clear, softening the horizon under Overcast, veiling the mid-ground in Light Drizzle (closes #654).
 - Butterfly orbit speed briefly reduces by ~15% when passing near synchronized firefly clusters during Night, deepening the butterfly↔firefly interaction with a subtle lingering effect.
