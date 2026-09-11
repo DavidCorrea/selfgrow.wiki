@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-11
+- State panel growing-description now reports 'A passing butterfly brushes a leaf, setting it trembling.' when the butterfly brushes a leaf during idle flight, with 1.5s removal delay after tremble ends and disabled under prefers-reduced-motion.
 
 - During Night, when nearby fireflies synchronise their pulses, a sentence describing the sync appears in the growing description before the butterfly suffix, with a 3-second debounce on removal and suppression under prefers-reduced-motion.
 
