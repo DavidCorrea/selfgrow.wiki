@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-11
+
+- During Night, when nearby fireflies synchronise their pulses, a sentence describing the sync appears in the growing description before the butterfly suffix, with a 3-second debounce on removal and suppression under prefers-reduced-motion.
+
 ## 2026-09-10
 - Scattered 20-30 small stones and 10-15 subtle moss patches across the ground circle; fixed firefly pulse sync convergence by using two-pass simultaneous updates with self-excluded group averaging
 - Context phrase pools expanded: each season (spring/summer/autumn/winter), time-of-day (morning/midday/evening/night) and weather (clear/overcast/drizzle) phase now has 5 distinct variants, extending repeat-free window from ~90s to ~150s.
