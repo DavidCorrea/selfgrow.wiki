@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-12
+- Firefly drift bends slightly toward blooming flowers during Night phase, adding to the ecosystem feel.
 
 - Butterfly pause duration extended from 3-5s to 5-8s when visiting a pollinated flower, making pollination behaviorally visible beyond the visual trace
 
