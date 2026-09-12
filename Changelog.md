@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-12
+- N/A — config table export/dedup already complete; no file changes required.
 - When the butterfly returns to a previously visited flower, the garden acknowledgment text now calmly references the return visit, with a 4-phrase pool and 30-second cooldown.
 - Firefly drift bends slightly toward blooming flowers during Night phase, adding to the ecosystem feel.
 
