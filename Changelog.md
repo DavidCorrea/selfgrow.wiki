@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-12
+- When the butterfly returns to a previously visited flower, the garden acknowledgment text now calmly references the return visit, with a 4-phrase pool and 30-second cooldown.
 - Firefly drift bends slightly toward blooming flowers during Night phase, adding to the ecosystem feel.
 
 - Butterfly pause duration extended from 3-5s to 5-8s when visiting a pollinated flower, making pollination behaviorally visible beyond the visual trace
