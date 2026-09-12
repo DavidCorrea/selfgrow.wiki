@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-12
+
+- Butterfly pause duration extended from 3-5s to 5-8s when visiting a pollinated flower, making pollination behaviorally visible beyond the visual trace
+
 ## 2026-09-11
 - State panel growing-description now reports 'A passing butterfly brushes a leaf, setting it trembling.' when the butterfly brushes a leaf during idle flight, with 1.5s removal delay after tremble ends and disabled under prefers-reduced-motion.
 
