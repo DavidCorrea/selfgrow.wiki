@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-14
+
+- Fireflies drift outward when butterfly lands on a nearby flower at Night — subtle scatter effect with eased 2s outward / 4s return, disabled under prefers-reduced-motion
+
 ## 2026-09-12
 - N/A — config table export/dedup already complete; no file changes required.
 - When the butterfly returns to a previously visited flower, the garden acknowledgment text now calmly references the return visit, with a 4-phrase pool and 30-second cooldown.
