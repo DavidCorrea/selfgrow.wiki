@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-15
+- Each return visit now adds a small permanent bloom bonus (0.025, capped at 0.5) so flowers open a little more readily over repeated visits — the garden remembers your accumulated attention.
 - Returning visitor acknowledgment now celebrates cumulative visit milestones (3rd, 5th, 10th visit) with warmer text.
 - Butterfly orbit radius shrinks up to 40% toward garden center after 20-60s of camera stillness, lerping back over 5s when camera moves. State panel notifies when butterfly settles.
 
