@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-15
+
+- Cumulative visit count now tracked and persisted — returning visitors are counted across sessions.
+
 ## 2026-09-14
 
 - Fireflies drift outward when butterfly lands on a nearby flower at Night — subtle scatter effect with eased 2s outward / 4s return, disabled under prefers-reduced-motion
