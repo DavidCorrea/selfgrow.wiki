@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-15
+- Returning visitor acknowledgment now celebrates cumulative visit milestones (3rd, 5th, 10th visit) with warmer text.
 - Butterfly orbit radius shrinks up to 40% toward garden center after 20-60s of camera stillness, lerping back over 5s when camera moves. State panel notifies when butterfly settles.
 
 - Cumulative visit count now tracked and persisted — returning visitors are counted across sessions.
