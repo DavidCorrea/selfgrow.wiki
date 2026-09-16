@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-16
+- Firefly glow peak intensity scales with cumulative return visit count, reaching 0.25 cap at 100+ visits
 
 - Butterfly flies closer to the garden centre after repeated return visits — a quiet acknowledgment of familiarity, additive with the within-session stillness settle.
 
