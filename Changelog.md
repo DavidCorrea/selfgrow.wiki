@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-16
+
+- Butterfly flies closer to the garden centre after repeated return visits — a quiet acknowledgment of familiarity, additive with the within-session stillness settle.
+
 ## 2026-09-15
 - Each return visit now adds a small permanent bloom bonus (0.025, capped at 0.5) so flowers open a little more readily over repeated visits — the garden remembers your accumulated attention.
 - Returning visitor acknowledgment now celebrates cumulative visit milestones (3rd, 5th, 10th visit) with warmer text.
