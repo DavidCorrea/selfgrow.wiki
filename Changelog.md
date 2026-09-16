@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-16
+- Lightened ground plane colours across all seasons so plants stand out against the soil — spring 0x6a4a38, summer 0x7a5a40, autumn 0x8a6a4a, winter 0x5a3a2a.
 - Tone mapping switched to Reinhard at exposure 1.2 for visible shadow detail at night/overcast; plant growth scale no longer drops below 0.35 on first frame.
 - Widened weather phase sky colour separation: Overcast is now visibly greyer/dimmer and Light Drizzle is now visibly cool/blue-tinted, making all three phases unmistakably distinct
 - Firefly glow peak intensity scales with cumulative return visit count, reaching 0.25 cap at 100+ visits
