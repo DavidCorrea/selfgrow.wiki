@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-16
+- Tone mapping switched to Reinhard at exposure 1.2 for visible shadow detail at night/overcast; plant growth scale no longer drops below 0.35 on first frame.
 - Widened weather phase sky colour separation: Overcast is now visibly greyer/dimmer and Light Drizzle is now visibly cool/blue-tinted, making all three phases unmistakably distinct
 - Firefly glow peak intensity scales with cumulative return visit count, reaching 0.25 cap at 100+ visits
 
