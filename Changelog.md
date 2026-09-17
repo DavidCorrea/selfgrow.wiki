@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-17
+- Fixed selftest crash in glow-trail particle verification by correcting state object access path.
 - Persistence now imports cycle duration from garden.js instead of maintaining a separate literal, preventing silent desync when SEASON_DURATION_MS changes.
 - Garden edge ring subtly warms toward gold as cumulative visits grow (milestones at 5, 10, 25, 50, 100 visits)
 - Fixed firefly greeting selftest ordering so the initial state check passes correctly.
