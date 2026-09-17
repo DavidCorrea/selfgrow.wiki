@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-17
+- Garden edge ring subtly warms toward gold as cumulative visits grow (milestones at 5, 10, 25, 50, 100 visits)
 - Fixed firefly greeting selftest ordering so the initial state check passes correctly.
 - Widened seasonal ground colour palette so each season reads distinctly: winter=cool taupe, spring=warm umber, summer=golden tan, autumn=rusty terracotta.
 
