@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-17
+
+- Plant stems thickened to (0.020, 0.055) and leaf sizes increased by 60% for immediate botanical presence at default camera distance.
+
 ## 2026-09-16
 - Dormant bare stems that survived winter now mature into a third low-growing plant when spring arrives — shorter with broad spreading leaves and distinct green hues, fully integrated with the butterfly, fireflies, seasonal colours, and DOM descriptions.
 - Lightened ground plane colours across all seasons so plants stand out against the soil — spring 0x6a4a38, summer 0x7a5a40, autumn 0x8a6a4a, winter 0x5a3a2a.
