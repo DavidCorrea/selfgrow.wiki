@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-17
+- Fixed firefly greeting selftest ordering so the initial state check passes correctly.
 - Widened seasonal ground colour palette so each season reads distinctly: winter=cool taupe, spring=warm umber, summer=golden tan, autumn=rusty terracotta.
 
 - Plant stems thickened to (0.020, 0.055) and leaf sizes increased by 60% for immediate botanical presence at default camera distance.
