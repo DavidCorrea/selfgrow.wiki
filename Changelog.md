@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-18
+- Plant3 now flowers with warm amber blossoms (6 petals at 85% scale) clearly distinct from plant1's lavender and plant2's pale pink flowers
 - Third plant flower state is now persisted across visits and acknowledged in the returning visitor greeting with 'the low plant's flowers have bloomed/faded' phrasing.
 
 - Bloom phase now shows visibly larger petals (1.3x scale) and brighter/saturated colour vs bud/opening/fading phases — returning visitors can immediately see flowers that have bloomed.
