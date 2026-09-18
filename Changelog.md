@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-18
+
+- Bloom phase now shows visibly larger petals (1.3x scale) and brighter/saturated colour vs bud/opening/fading phases — returning visitors can immediately see flowers that have bloomed.
+
 ## 2026-09-17
 - Fixed selftest crash in glow-trail particle verification by correcting state object access path.
 - Persistence now imports cycle duration from garden.js instead of maintaining a separate literal, preventing silent desync when SEASON_DURATION_MS changes.
