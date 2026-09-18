@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-18
+- Third plant flower state is now persisted across visits and acknowledged in the returning visitor greeting with 'the low plant's flowers have bloomed/faded' phrasing.
 
 - Bloom phase now shows visibly larger petals (1.3x scale) and brighter/saturated colour vs bud/opening/fading phases — returning visitors can immediately see flowers that have bloomed.
 
