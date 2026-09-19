@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-19
+- Butterfly now occasionally acknowledges the third plant's warm amber blossoms when pausing at its pollinated bloom.
 - Fixed dawn mist opacity check under prefers-reduced-motion — getTargetOpacity now correctly returns 0 when reducedMotion is set on the state object
 - A tiny dried brown calyx ring now appears at each plant's stem tip when its flower finishes fading, remaining through the dormant phase as a quiet trace of past bloom cycles, then removed when budding begins.
 - Seeds from the third plant now germinate into subtly warmer green sprouts, deepening the distinct character of each plant lineage.
