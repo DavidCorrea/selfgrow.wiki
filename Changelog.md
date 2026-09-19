@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-19
+
+- After butterfly pollination, nearby fireflies drift subtly toward the flower over ~60s, with competing biases from multiple flowers and state panel descriptions during Night.
+
 ## 2026-09-18
 - Plant3 now flowers with warm amber blossoms (6 petals at 85% scale) clearly distinct from plant1's lavender and plant2's pale pink flowers
 - Third plant flower state is now persisted across visits and acknowledged in the returning visitor greeting with 'the low plant's flowers have bloomed/faded' phrasing.
