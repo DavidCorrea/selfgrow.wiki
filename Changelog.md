@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-19
+- Seeds from the third plant now germinate into subtly warmer green sprouts, deepening the distinct character of each plant lineage.
 - Leaves near plant3 now show a warmer amber tint (0xdd8840) during autumn, adding subtle visual variety that reflects the third plant's character
 - Seed descriptions now correctly read 'near the low plant' for seeds from the third plant (plant3) instead of incorrectly falling through to 'central'.
 
