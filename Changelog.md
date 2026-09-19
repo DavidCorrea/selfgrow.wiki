@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-19
+- Leaves near plant3 now show a warmer amber tint (0xdd8840) during autumn, adding subtle visual variety that reflects the third plant's character
 - Seed descriptions now correctly read 'near the low plant' for seeds from the third plant (plant3) instead of incorrectly falling through to 'central'.
 
 - After butterfly pollination, nearby fireflies drift subtly toward the flower over ~60s, with competing biases from multiple flowers and state panel descriptions during Night.
