@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-19
+- Plant stems now show a subtle permanent darkening tint (3–10% toward deeper brown) as visitCount increases, applied each tick after the seasonal colour lerp.
 - Firefly dot count now scales with cumulative visits: +1 dot per plant every 5 visits (capped at +3, max 9 per plant), making the night garden feel progressively more alive for frequent visitors.
 - Returning-visitor ground warmth pulse now correctly initializes to 0, fixing selftest failure on first visits
 - Butterfly now occasionally acknowledges the third plant's warm amber blossoms when pausing at its pollinated bloom.
