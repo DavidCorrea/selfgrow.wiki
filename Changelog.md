@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-19
+- Added a tiny ground beetle that emerges near plant stems during warm Spring/Summer daytime, crawls slowly when the camera is still, and fades out during rain, night, or winter.
 - Ambient wind audio now carries a subtle warm resonance for returning visitors, with gain tiered by visit count
 - Return-visitor butterfly greeting now scales with familiarity: ≥5 visits gets closer start and longer duration, ≥15 visits adds a hover pause before outward drift
 - Fixed selftest verification of return-visitor butterfly centre-cross feature; creature state is now correctly accessed from gardenState.creature.
