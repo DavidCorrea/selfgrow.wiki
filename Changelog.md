@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-19
+- Ground ripple wave angles now slowly rotate with the seasons: eastward in Spring, southward in Summer, westward in Autumn, north-westward in Winter — affecting ground displacement, seed drift, and butterfly drift as a subtle seasonal cue.
 - Added a tiny ground beetle that emerges near plant stems during warm Spring/Summer daytime, crawls slowly when the camera is still, and fades out during rain, night, or winter.
 - Ambient wind audio now carries a subtle warm resonance for returning visitors, with gain tiered by visit count
 - Return-visitor butterfly greeting now scales with familiarity: ≥5 visits gets closer start and longer duration, ≥15 visits adds a hover pause before outward drift
