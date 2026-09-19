@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-19
+- Ambient wind audio now carries a subtle warm resonance for returning visitors, with gain tiered by visit count
 - Return-visitor butterfly greeting now scales with familiarity: ≥5 visits gets closer start and longer duration, ≥15 visits adds a hover pause before outward drift
 - Fixed selftest verification of return-visitor butterfly centre-cross feature; creature state is now correctly accessed from gardenState.creature.
 - Butterfly now starts near the garden centre and drifts outward on return visits — a subtle flutter greeting when visitCount >= 2 (issue #752).
