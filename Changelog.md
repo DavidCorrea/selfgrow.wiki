@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-19
+- Firefly dot count now scales with cumulative visits: +1 dot per plant every 5 visits (capped at +3, max 9 per plant), making the night garden feel progressively more alive for frequent visitors.
 - Returning-visitor ground warmth pulse now correctly initializes to 0, fixing selftest failure on first visits
 - Butterfly now occasionally acknowledges the third plant's warm amber blossoms when pausing at its pollinated bloom.
 - Fixed dawn mist opacity check under prefers-reduced-motion — getTargetOpacity now correctly returns 0 when reducedMotion is set on the state object
