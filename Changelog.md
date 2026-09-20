@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-20
+- Beetle now emerges gradually over the first 20% of Spring and retreats over the last 20% of Autumn, plus a small dark burrow opening appears on the ground during Winter.
 - Dawn mist now leaves transient moisture beads on leaves and a subtle wet sheen on the beetle's carapace during early Morning, fading with the mist.
 
 - The ground beetle now pauses briefly at the nearest fallen petal after a light drizzle ends, reorients toward it, and resumes crawling — silenced under reduced motion or while the camera is moving.
