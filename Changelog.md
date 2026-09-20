@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-20
+
+- The ground beetle now pauses briefly at the nearest fallen petal after a light drizzle ends, reorients toward it, and resumes crawling — silenced under reduced motion or while the camera is moving.
+
 ## 2026-09-19
 - During Light Drizzle, blooming flowers release 1–2 tiny petals that drift down with a gentle flutter, rest on the soil, and fade away after rain ends
 - Ground ripple wave angles now slowly rotate with the seasons: eastward in Spring, southward in Summer, westward in Autumn, north-westward in Winter — affecting ground displacement, seed drift, and butterfly drift as a subtle seasonal cue.
