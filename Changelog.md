@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-20
+- Dawn mist now leaves transient moisture beads on leaves and a subtle wet sheen on the beetle's carapace during early Morning, fading with the mist.
 
 - The ground beetle now pauses briefly at the nearest fallen petal after a light drizzle ends, reorients toward it, and resumes crawling — silenced under reduced motion or while the camera is moving.
 
