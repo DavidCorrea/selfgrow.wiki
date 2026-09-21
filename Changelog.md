@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-21
+- Returning-visitor greeting now detects beetle emergence in Spring and retreat in Winter, notices newly scattered ground seeds, and mentions fresh green sprouts when seeds appear in Spring.
 - Visit acknowledgments now have three new deeper tiers: 25 visits (many seasons), 50 visits (visible presence), and 100 visits (deep familiarity — the garden knows you). All existing milestone texts remain unchanged.
 - Butterfly briefly lifts when passing near active ground beetle during warm Clear daytime conditions, settling back over 2s with cooldown.
 - Beetle crawl speed gradually reduces after 40s of camera stillness and occasionally pauses after 80s, then resets when camera moves
