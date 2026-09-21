@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-21
+- Beetle crawl speed gradually reduces after 40s of camera stillness and occasionally pauses after 80s, then resets when camera moves
 - Third plant flowers now warm progressively toward deep amber-orange with cumulative visits, shifting at milestones 5, 10, 25, 50 visits
 
 - Added 'Visit' section to state panel showing cumulative visit count ('First visit' for new visitors, 'Visit #N' for returning visitors)
