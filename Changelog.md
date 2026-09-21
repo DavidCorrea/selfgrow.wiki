@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-21
+
+- Added 'Visit' section to state panel showing cumulative visit count ('First visit' for new visitors, 'Visit #N' for returning visitors)
+
 ## 2026-09-20
 - Beetle now emerges gradually over the first 20% of Spring and retreats over the last 20% of Autumn, plus a small dark burrow opening appears on the ground during Winter.
 - Dawn mist now leaves transient moisture beads on leaves and a subtle wet sheen on the beetle's carapace during early Morning, fading with the mist.
