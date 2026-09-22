@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-22
+- Scene background is now a vertical canvas gradient — lighter near the horizon, deeper overhead, carrying day/night phase hues and weather sky tints for atmospheric depth.
 
 - Fixed selftest parameter name for ground plane radial segments check (CircleGeometry uses 'segments', not 'radialSegments'). Ground radius, ring, perimeter, scrub, camera bounds, and ground-details spread were already at their target values for the enlarged ground.
 
