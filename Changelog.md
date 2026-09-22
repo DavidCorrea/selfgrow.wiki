@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-22
+- Garden acknowledgments now reflect session duration at 30s, 60s, 120s, and 180s thresholds, composing with existing stillness/presence/transition acknowledgments.
 - Expanded seasonal, time-of-day, and weather context phrase pools from 5 to 10+ variants each to reduce text repetition across variant cycles
 - Garden now announces phase transitions (day cycle, weather, seasons) with brief atmospheric phrases in the acknowledgment panel, drawn from varied pools with 10s persistence.
 - Scene background is now a vertical canvas gradient — lighter near the horizon, deeper overhead, carrying day/night phase hues and weather sky tints for atmospheric depth.
