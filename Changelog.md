@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-22
+
+- Fixed selftest parameter name for ground plane radial segments check (CircleGeometry uses 'segments', not 'radialSegments'). Ground radius, ring, perimeter, scrub, camera bounds, and ground-details spread were already at their target values for the enlarged ground.
+
 ## 2026-09-21
 - Cumulative visits now leave a subtle permanent warm baseline in ground colour: ~3% at 25 visits, ~5% at 50, ~8% at 100 (issue #789).
 - Returning-visitor greeting now detects beetle emergence in Spring and retreat in Winter, notices newly scattered ground seeds, and mentions fresh green sprouts when seeds appear in Spring.
