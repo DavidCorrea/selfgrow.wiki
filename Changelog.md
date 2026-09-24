@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-24
+
+- Transition acknowledgments no longer leave the acknowledgment blank; they fall back to a calm phrase until the next presence check refills it.
+
 ## 2026-09-22
 - Garden acknowledgments now reflect session duration at 30s, 60s, 120s, and 180s thresholds, composing with existing stillness/presence/transition acknowledgments.
 - Expanded seasonal, time-of-day, and weather context phrase pools from 5 to 10+ variants each to reduce text repetition across variant cycles
