@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-24
+- State panel plot description now periodically references the garden's accumulated visit history during the session, with a 90-120s interval, 30s camera-interaction cooldown, and a pool of 6 non-repeating phrases.
 - Fixed selftest.js assertions and daynight.js comment to reflect raised MIN_AMBIENT_INTENSITY (0.35), directional light max (1.6), and toneMappingExposure (1.5) for guaranteed botanical visibility across all phase/weather combinations.
 
 - Transition acknowledgments no longer leave the acknowledgment blank; they fall back to a calm phrase until the next presence check refills it.
