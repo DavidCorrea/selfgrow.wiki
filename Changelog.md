@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-24
+- Fixed selftest.js assertions and daynight.js comment to reflect raised MIN_AMBIENT_INTENSITY (0.35), directional light max (1.6), and toneMappingExposure (1.5) for guaranteed botanical visibility across all phase/weather combinations.
 
 - Transition acknowledgments no longer leave the acknowledgment blank; they fall back to a calm phrase until the next presence check refills it.
 
