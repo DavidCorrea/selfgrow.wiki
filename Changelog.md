@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-25
+
+- Plant stem and leaf materials now carry a subtle emissive colour (intensity 0.10/0.08) ensuring minimum botanical visibility during Night, Overcast, Winter, and transition phases — resolves issue where plants appeared as near-invisible thin lines in dim conditions.
+
 ## 2026-09-24
 - Each garden cycle constant now lives in exactly one module: season durations in garden.js, day/night in daynight.js, weather in weather.js; all consumers import from the authoritative source.
 - State panel plot description now periodically references the garden's accumulated visit history during the session, with a 90-120s interval, 30s camera-interaction cooldown, and a pool of 6 non-repeating phrases.
