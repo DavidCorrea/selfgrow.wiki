@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-25
+- Fixed offline-summary overlay text overlaps and container collapse by adding overflow containment and min-height; exposed offline summary visibility in agent tools.
 - Fix tap target sizes: Gather Wood and OK dismiss buttons now have min-height 40px for WCAG compliance on all viewports.
 - Fixed selftest persistence round-trip test where engine.reset() was wiping localStorage before engine.init() could load saved upgrade state. The game already had all required feature code (craftUpgrade, sharpen button, goal switching, agent tools) — only the test needed fixing.
 - Desktop layout now fills ≥80% of window width with side-by-side panels on viewports ≥ 900px; single-column reflow preserved on ≤ 480px.
