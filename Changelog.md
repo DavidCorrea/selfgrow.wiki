@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-25
+- Gentle wind-gain swell accent on weather and time-of-day phase transitions, coordinated with transition acknowledgment text.
 
 - Plant stem and leaf materials now carry a subtle emissive colour (intensity 0.10/0.08) ensuring minimum botanical visibility during Night, Overcast, Winter, and transition phases — resolves issue where plants appeared as near-invisible thin lines in dim conditions.
 
