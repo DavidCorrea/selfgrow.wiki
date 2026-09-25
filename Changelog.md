@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-25
+- Fixed selftest persistence round-trip test where engine.reset() was wiping localStorage before engine.init() could load saved upgrade state. The game already had all required feature code (craftUpgrade, sharpen button, goal switching, agent tools) — only the test needed fixing.
 - Desktop layout now fills ≥80% of window width with side-by-side panels on viewports ≥ 900px; single-column reflow preserved on ≤ 480px.
 - Offline-summary overlay background is now fully opaque so page text no longer bleeds through the dialog
 - Player can now click/tap or press Enter/Space to Gather Wood (+1 instantly, 500ms cooldown), returning after absence shows a summary of wood gathered while away, and a persistent goal panel tracks progress toward gathering 10 wood with a pixel-art progress bar.
