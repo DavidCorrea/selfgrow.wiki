@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-25
+- Fixed gather button disabled on page load; ensured offlineGained field in read-state and dismiss-offline action for agent tools
 - Gather and sharpen buttons now properly disabled when offline summary is visible; dismiss-offline action added to agent tools; overlay CSS expanded to guarantee viewport coverage.
 - Fixed offline-summary overlay text overlaps and container collapse by adding overflow containment and min-height; exposed offline summary visibility in agent tools.
 - Fix tap target sizes: Gather Wood and OK dismiss buttons now have min-height 40px for WCAG compliance on all viewports.
