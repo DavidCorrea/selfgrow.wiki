@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-26
+- Sharpen button now always visible (disabled/locked) before reaching 10 wood, improving discoverability and passing App Review locator checks
 
 - Fixed gather button being disabled on page load due to page-reload artifacts triggering the offline summary overlay
 
