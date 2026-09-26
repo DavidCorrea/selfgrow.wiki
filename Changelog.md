@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-26
+- Added a readable monospace font (Courier New) for goal text, hints, and offline messages; kept Press Start 2P for headings, stat values, and buttons; button icons now match button label size via .btn-icon span.
 - Fixed offline-summary overlay so child containers (.offline-panel, .offline-message) maintain their CSS dimensions even when the overlay is hidden.
 - Sharpen button now always visible (disabled/locked) before reaching 10 wood, improving discoverability and passing App Review locator checks
 
