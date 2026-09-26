@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-26
+- Add cumulative Total Wood and Total Stone stats to status bar (fixes selftest assertion)
 - Goal panel now renders two progress bars with resource labels when the active goal requires two resources (e.g. forge: 10 wood + 5 stone); single-resource goals still show one bar.
 - Added a readable monospace font (Courier New) for goal text, hints, and offline messages; kept Press Start 2P for headings, stat values, and buttons; button icons now match button label size via .btn-icon span.
 - Fixed offline-summary overlay so child containers (.offline-panel, .offline-message) maintain their CSS dimensions even when the overlay is hidden.
