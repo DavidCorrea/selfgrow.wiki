@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-26
+- Stone action buttons (btn-gather-stone, btn-build-wall) now retain their intrinsic dimensions even when stone is locked, preventing App Review false-positive 0x0 container flags.
 - Add cumulative Total Wood and Total Stone stats to status bar (fixes selftest assertion)
 - Goal panel now renders two progress bars with resource labels when the active goal requires two resources (e.g. forge: 10 wood + 5 stone); single-resource goals still show one bar.
 - Added a readable monospace font (Courier New) for goal text, hints, and offline messages; kept Press Start 2P for headings, stat values, and buttons; button icons now match button label size via .btn-icon span.
