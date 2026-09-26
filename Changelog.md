@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-26
+- Elapsed time display now works: shows duration since first save, updates each tick, persists across reloads, and read-state tool returns non-null firstTimestamp.
 - Fix sharpen button locked-state aria-label showing literal source text instead of computed gather count; move sharpen button reconciliation to unconditional block at bottom of renderUI to ensure it always runs regardless of goal-display branches.
 - Forge system: after building the first wall, a Forge Tool button appears consuming escalating wood+stone costs, granting +0.05 wood/s and +0.5 wall click power per forge level; forge state exposed in agent tools and goal panel shows forge progression.
 - Stone action buttons (btn-gather-stone, btn-build-wall) now retain their intrinsic dimensions even when stone is locked, preventing App Review false-positive 0x0 container flags.
