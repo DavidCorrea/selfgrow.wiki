@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-26
+
+- Fixed gather button being disabled on page load due to page-reload artifacts triggering the offline summary overlay
+
 ## 2026-09-25
 - Fixed gather button disabled on page load; ensured offlineGained field in read-state and dismiss-offline action for agent tools
 - Gather and sharpen buttons now properly disabled when offline summary is visible; dismiss-offline action added to agent tools; overlay CSS expanded to guarantee viewport coverage.
