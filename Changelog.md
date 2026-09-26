@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-26
+- Forge system: after building the first wall, a Forge Tool button appears consuming escalating wood+stone costs, granting +0.05 wood/s and +0.5 wall click power per forge level; forge state exposed in agent tools and goal panel shows forge progression.
 - Stone action buttons (btn-gather-stone, btn-build-wall) now retain their intrinsic dimensions even when stone is locked, preventing App Review false-positive 0x0 container flags.
 - Add cumulative Total Wood and Total Stone stats to status bar (fixes selftest assertion)
 - Goal panel now renders two progress bars with resource labels when the active goal requires two resources (e.g. forge: 10 wood + 5 stone); single-resource goals still show one bar.
