@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-26
+- Fixed offline-summary overlay so child containers (.offline-panel, .offline-message) maintain their CSS dimensions even when the overlay is hidden.
 - Sharpen button now always visible (disabled/locked) before reaching 10 wood, improving discoverability and passing App Review locator checks
 
 - Fixed gather button being disabled on page load due to page-reload artifacts triggering the offline summary overlay
