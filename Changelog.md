@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-27
+- Fixed expedition system agent tool test — gather stone before expedition call so the test passes after forging to level 5
 - Offline summary overlay now reliably appears after any reload where resources were gained, removing the >3-second guard that suppressed it for short absences.
 - Fixed progress bar self-test to correctly validate capped progress display for wall/sharpening goals
 
