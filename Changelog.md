@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-27
+- Sandbox mode added: clone current state into an isolated copy, fast-forward 10x/1h/1d/1mo to see projected resources and milestones, exit discards all changes — the real save is never touched.
 - Fixed expedition system agent tool test — gather stone before expedition call so the test passes after forging to level 5
 - Offline summary overlay now reliably appears after any reload where resources were gained, removing the >3-second guard that suppressed it for short absences.
 - Fixed progress bar self-test to correctly validate capped progress display for wall/sharpening goals
