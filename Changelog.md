@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-27
+- Offline summary overlay now reliably appears after any reload where resources were gained, removing the >3-second guard that suppressed it for short absences.
 - Fixed progress bar self-test to correctly validate capped progress display for wall/sharpening goals
 
 - Old saves that already had a sharpen upgrade but predated the stone system now correctly unlock stone on load instead of hiding it forever.
