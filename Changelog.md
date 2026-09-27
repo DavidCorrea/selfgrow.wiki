@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-27
+
+- Old saves that already had a sharpen upgrade but predated the stone system now correctly unlock stone on load instead of hiding it forever.
+
 ## 2026-09-26
 - Action buttons (sharpen, gather-stone, build-wall, forge) now reconcile their enabled/disabled state in the same frame as the offline overlay dismissal, instead of waiting for the next 500ms renderUI interval.
 - Fixed offline milestone announcement tests so returning with wood≥10/sharpen-not-done or stone≥5/wall-not-built correctly triggers the milestone announcement in the summary overlay.
