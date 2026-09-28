@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-28
+- The welcome-back summary now says what a credited away discovery is worth — its wood/s bonus, kept for good — and the read-state tool reports the same bonus to agents, while a return that grants nothing shows no bonus line.
 - Added a Save Backup panel and matching read-save-code/restore-save agent tools, letting players copy their save as a text code and paste it back on another browser or after clearing data, with corrupted codes rejected without touching the existing save.
 - Screen readers now hear a polite announcement naming the completed goal and the new one whenever the goal changes, making selfgrow playable without seeing the screen.
 - Goal panel now shows exact 'current / target' numbers beside each progress bar, using the same rounding the read-state tool reports and announcing the goal, numbers and bar together for screen readers.
