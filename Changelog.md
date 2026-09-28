@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-28
+- Time away now turns something up: returning after a minute or more credits one named discovery, determined by how long you were gone, whose wood-rate bonus lasts and shows in the status panel.
 - Opening the sandbox or welcome-back overlay now hides the game behind it from layout, focus, and screen readers, and closing it restores the page exactly as it was.
 
 - Sandbox fast-forward now works no matter how it is reached — it builds its own rehearsal clone if none is open (including right after exiting), reports the wood gained and milestones crossed over the simulated hour, and always leaves the real save untouched.
