@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-28
+
+- Sandbox fast-forward now works no matter how it is reached — it builds its own rehearsal clone if none is open (including right after exiting), reports the wood gained and milestones crossed over the simulated hour, and always leaves the real save untouched.
+
 ## 2026-09-27
 - Fixed progress-to-next in agent tools: now correctly reports full cost (not remainder) when player has enough resources
 - Sandbox mode added: clone current state into an isolated copy, fast-forward 10x/1h/1d/1mo to see projected resources and milestones, exit discards all changes — the real save is never touched.
