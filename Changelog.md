@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-28
+- Sharpen Axe now unlocks at exactly the same moment for players and agents — once the 10-wood first goal is reached — with the button updating on the normal render cycle and agents refused with a plain reason before then.
 - The welcome-back panel now states how long you were away in human text (e.g. '3m 20s' or '1d 4h 0m'), and the same duration is readable by agents as offlineElapsed in read-state.
 - Time away now turns something up: returning after a minute or more credits one named discovery, determined by how long you were gone, whose wood-rate bonus lasts and shows in the status panel.
 - Opening the sandbox or welcome-back overlay now hides the game behind it from layout, focus, and screen readers, and closing it restores the page exactly as it was.
