@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- A tab left in the background now credits the whole time away when you come back — the wood and stone counters jump to what the game truly earned, and the welcome-back panel appears with how long you were away, what you gathered, any find and your next goal, exactly as a reload would show. Nothing accrues silently while the tab is hidden.
 - Each system's card picture now grows with its level — the wood tree fills out and fruits, stone walls rise, the forge glow strengthens, and expedition maps gain markers — while staying static under reduced motion.
 - Returning after a long absence always turns up a new named away discovery — the ladder of finds never runs out, so there is always something stronger to wait for.
 - The time-rehearsal sandbox now announces only the milestones a real absence would cross — never a milestone the player had already reached — and each fast-forward replaces the previous run's milestone list instead of piling onto it.
