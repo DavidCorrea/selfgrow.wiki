@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Rates and amounts now read identically everywhere — the status panel, sandbox, counters, welcome-back panel and goal labels all use one engine rule per kind, so the page can no longer contradict itself about the same value.
 - The "+N / chop" on the Wood card, the Gather Wood button's "(+N)", and the chop power an agent reads now all come from one engine rule — they can never show three different numbers.
 - The read-state tool now tells agents whether the wall can be built and whether expeditions are unlocked using the game engine's shared rules, so an agent and the page can never report different milestones.
 - Added a Last return control to the status panel that re-opens the most recent welcome-back summary (absence, earnings, find, next goal), plus a matching show-return agent action and a read-state returnAvailable field.
