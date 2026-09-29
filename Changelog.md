@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The welcome-back panel now words a return's find from one rule: a newly credited find reads as news and names the wood/s it added, while a repeat or a weaker find says plainly that nothing new was added — and agents reading the return see the exact same sentence.
 - A return now offers a decision: the welcome-back panel shows the away event with exactly two choices, each stating what it grants, and taking one applies exactly that effect once.
 - Added a read-rules agent tool: one read now returns the game's ordered goals, every action's cost and effect, what unlocks what, and the next away find with the absence it needs — all taken from the engine's own constants so an agent can learn the game without seeing the screen.
 - Sandbox gains a one-click control that names the next away find and fast-forwards the clone by exactly the absence it needs, with a matching agent tool for the same jump (closes #1031).
