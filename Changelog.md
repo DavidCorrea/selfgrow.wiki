@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Returning after a long absence always turns up a new named away discovery — the ladder of finds never runs out, so there is always something stronger to wait for.
 - The time-rehearsal sandbox now announces only the milestones a real absence would cross — never a milestone the player had already reached — and each fast-forward replaces the previous run's milestone list instead of piling onto it.
 - The wood rate shown after earning expedition maps now comes from one engine rule, so the status panel, the sandbox rehearsal and the read-state tool always match what the game actually pays.
 - Each system card's action is now a big pixel-art picture — a tree to chop, rock to mine, anvil to forge, map to send — that is the button itself: it shakes/chips/sparks/sways and floats a '+N', and the same picture appears smaller in each resource's header chip.
