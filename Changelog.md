@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The whole game now stays on one screen at 1280×720 even with every system and upgrade unlocked — cards narrow into a single grid row and long upgrade lists show the latest few with an '…and N earlier upgrades' summary.
 - The welcome-back panel now always accounts for a real return: how long you were away, the wood its counters visibly gained, and anything that opened up — and the agent's read-state reports the same numbers.
 - Locked systems (stone, total stone, forge, maps, away find) no longer leave any text in the status panel until the game unlocks them, and the stone rate shown is now the exact rate the game applies.
 - Rehearsing time in the sandbox now names the same away find a real absence would, and the panel shows how long was simulated, what was earned, and what was found.
