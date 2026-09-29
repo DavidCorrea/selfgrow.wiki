@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The Wood, Stone, Forge and Expeditions card headers now show the game's own pixel-art icons instead of platform emoji, so the game looks the same on every device.
 - The sandbox now names the away event and its two options a real absence of the same length would offer — shown read-only (never resolved, real save untouched) and reported by the sandbox fast-forward tools to agents.
 - The welcome-back panel now names the away-event option you chose and the effect it granted, and both options are keyboard-reachable.
 - The welcome-back panel now words a return's find from one rule: a newly credited find reads as news and names the wood/s it added, while a repeat or a weaker find says plainly that nothing new was added — and agents reading the return see the exact same sentence.
