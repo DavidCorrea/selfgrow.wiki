@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Rehearsing an absence in the sandbox now shows the away decision that is actually waiting in your save — title and both choices — instead of inventing a different happening, and a rehearsal never spends or clears that pending choice.
 - The status panel now names any away decision a return left waiting, and Last return re-opens it, so a held choice can't be forgotten.
 - The Wood, Stone, Forge and Expeditions card headers now show the game's own pixel-art icons instead of platform emoji, so the game looks the same on every device.
 - The sandbox now names the away event and its two options a real absence of the same length would offer — shown read-only (never resolved, real save untouched) and reported by the sandbox fast-forward tools to agents.
