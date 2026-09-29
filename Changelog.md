@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The welcome-back panel now closes with how far the next goal is — each resource's current/target beside the goal's name (e.g. "Next: Gather 10 wood (Wood: 3 / 10)") — the same figures the goal panel shows beside its bar and read-state reports.
 - Rates and amounts now read identically everywhere — the status panel, sandbox, counters, welcome-back panel and goal labels all use one engine rule per kind, so the page can no longer contradict itself about the same value.
 - The "+N / chop" on the Wood card, the Gather Wood button's "(+N)", and the chop power an agent reads now all come from one engine rule — they can never show three different numbers.
 - The read-state tool now tells agents whether the wall can be built and whether expeditions are unlocked using the game engine's shared rules, so an agent and the page can never report different milestones.
