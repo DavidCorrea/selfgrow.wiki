@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Returns on the same cadence now offer a different happening each time instead of repeating the same two choices: the away-event pool advances with the save's own history, deterministically, and the sandbox rehearsal shows exactly what the next real return would offer.
 - The away event's permanent-rate choice now scales with your own production — it adds 5% of your wood/s (rounded the same way the page rounds every amount) instead of a fixed +0.02, so the wood lump and the permanent bonus stay a genuine either/or at every stage; the button, the sandbox rehearsal and the agent's read all state that one figure.
 - read-rules now teaches an agent the away loop — the endless away-find ladder, the two-choice away event a return of a minute or more offers, and the sandbox rehearsal of an absence — with every figure read from the engine's own rules.
 - The welcome-back panel now remembers which away option you chose, so re-opening the last return — even after a page reload — still says what you picked and what it granted, and agents can read the same choice from read-state.
