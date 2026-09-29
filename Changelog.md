@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The sandbox rehearsal panel now shows 'Total Stone Earned' beside 'Stone' (mirroring the existing 'Total Wood Earned') and its Milestones row reports only upgrade/wall/forge levels, so no word labels both the amount you hold and a lifetime total.
 - Returning after an absence now draws from six away happenings instead of three, so a regular visitor keeps meeting decisions they have not just seen — while the same absence still always yields the same happening and a waiting one survives a reload unchanged.
 - Every icon in the interface — the scroll on Last return, the padlock/axe on Sharpen Axe, the castle on Build Wall, the floppy and clipboard on the save buttons, and the stopwatch by the sandbox title — is now drawn as a palette pixel sprite, so the whole game reads 8-bit and looks the same on every device.
 - Sandbox rehearsals now copy the engine's complete save snapshot, so the Finds list and the last return's account are never silently missing from a time rehearsal.
