@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Each system's card picture now grows with its level — the wood tree fills out and fruits, stone walls rise, the forge glow strengthens, and expedition maps gain markers — while staying static under reduced motion.
 - Returning after a long absence always turns up a new named away discovery — the ladder of finds never runs out, so there is always something stronger to wait for.
 - The time-rehearsal sandbox now announces only the milestones a real absence would cross — never a milestone the player had already reached — and each fast-forward replaces the previous run's milestone list instead of piling onto it.
 - The wood rate shown after earning expedition maps now comes from one engine rule, so the status panel, the sandbox rehearsal and the read-state tool always match what the game actually pays.
