@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The sandbox now names the away event and its two options a real absence of the same length would offer — shown read-only (never resolved, real save untouched) and reported by the sandbox fast-forward tools to agents.
 - The welcome-back panel now names the away-event option you chose and the effect it granted, and both options are keyboard-reachable.
 - The welcome-back panel now words a return's find from one rule: a newly credited find reads as news and names the wood/s it added, while a repeat or a weaker find says plainly that nothing new was added — and agents reading the return see the exact same sentence.
 - A return now offers a decision: the welcome-back panel shows the away event with exactly two choices, each stating what it grants, and taking one applies exactly that effect once.
