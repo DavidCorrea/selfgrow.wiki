@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Sandbox rehearsals now copy the engine's complete save snapshot, so the Finds list and the last return's account are never silently missing from a time rehearsal.
 - The welcome-back account and sandbox panels now scroll when they are taller than the window, so the Continue button and the away-event choices stay reachable on a short phone screen instead of falling past the edge.
 - Returns on the same cadence now offer a different happening each time instead of repeating the same two choices: the away-event pool advances with the save's own history, deterministically, and the sandbox rehearsal shows exactly what the next real return would offer.
 - The away event's permanent-rate choice now scales with your own production — it adds 5% of your wood/s (rounded the same way the page rounds every amount) instead of a fixed +0.02, so the wood lump and the permanent bonus stay a genuine either/or at every stage; the button, the sandbox rehearsal and the agent's read all state that one figure.
