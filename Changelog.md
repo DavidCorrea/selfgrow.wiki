@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Every icon in the interface — the scroll on Last return, the padlock/axe on Sharpen Axe, the castle on Build Wall, the floppy and clipboard on the save buttons, and the stopwatch by the sandbox title — is now drawn as a palette pixel sprite, so the whole game reads 8-bit and looks the same on every device.
 - Sandbox rehearsals now copy the engine's complete save snapshot, so the Finds list and the last return's account are never silently missing from a time rehearsal.
 - The welcome-back account and sandbox panels now scroll when they are taller than the window, so the Continue button and the away-event choices stay reachable on a short phone screen instead of falling past the edge.
 - Returns on the same cadence now offer a different happening each time instead of repeating the same two choices: the away-event pool advances with the save's own history, deterministically, and the sandbox rehearsal shows exactly what the next real return would offer.
