@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The wood rate shown after earning expedition maps now comes from one engine rule, so the status panel, the sandbox rehearsal and the read-state tool always match what the game actually pays.
 - Each system card's action is now a big pixel-art picture — a tree to chop, rock to mine, anvil to forge, map to send — that is the button itself: it shakes/chips/sparks/sways and floats a '+N', and the same picture appears smaller in each resource's header chip.
 - The welcome-back panel and the read-state tool now name the find an absence turned up and state plainly whether it raised your wood rate (and by how much) or was already in your collection and added nothing new.
 - The welcome-back summary now names the next away discovery and how long you must be away to find it, or tells you there is nothing further to find once you own them all.
