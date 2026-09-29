@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Sandbox gains a one-click control that names the next away find and fast-forwards the clone by exactly the absence it needs, with a matching agent tool for the same jump (closes #1031).
 - Away finds now accumulate: every rung reached is kept in a collapsed Finds list naming each find with the wood/s it grants and showing the next locked find with the absence it needs, surviving reloads and portable save codes and readable by agents through read-state.
 - The sandbox rehearsal panel now names the next away find and the absence it takes — the same rung the status bar, welcome-back panel and agent tools report — so a rehearsal reads like the return it stands in for.
 - The welcome-back panel now closes with how far the next goal is — each resource's current/target beside the goal's name (e.g. "Next: Gather 10 wood (Wood: 3 / 10)") — the same figures the goal panel shows beside its bar and read-state reports.
