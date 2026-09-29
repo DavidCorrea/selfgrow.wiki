@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The sandbox rehearsal panel now names the next away find and the absence it takes — the same rung the status bar, welcome-back panel and agent tools report — so a rehearsal reads like the return it stands in for.
 - The welcome-back panel now closes with how far the next goal is — each resource's current/target beside the goal's name (e.g. "Next: Gather 10 wood (Wood: 3 / 10)") — the same figures the goal panel shows beside its bar and read-state reports.
 - Rates and amounts now read identically everywhere — the status panel, sandbox, counters, welcome-back panel and goal labels all use one engine rule per kind, so the page can no longer contradict itself about the same value.
 - The "+N / chop" on the Wood card, the Gather Wood button's "(+N)", and the chop power an agent reads now all come from one engine rule — they can never show three different numbers.
