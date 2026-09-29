@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The goal panel and the read-state tool now render the same shared goal rule, so the goal text, its progress bars and its action button can never disagree.
 - Returning players now see their next goal named at the end of the welcome-back summary, matching the goal panel.
 - The whole game now stays on one screen at 1280×720 even with every system and upgrade unlocked — cards narrow into a single grid row and long upgrade lists show the latest few with an '…and N earlier upgrades' summary.
 - The welcome-back panel now always accounts for a real return: how long you were away, the wood its counters visibly gained, and anything that opened up — and the agent's read-state reports the same numbers.
