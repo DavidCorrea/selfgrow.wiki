@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Locked systems (stone, total stone, forge, maps, away find) no longer leave any text in the status panel until the game unlocks them, and the stone rate shown is now the exact rate the game applies.
 - Rehearsing time in the sandbox now names the same away find a real absence would, and the panel shows how long was simulated, what was earned, and what was found.
 
 - The game is now one screen: a compact header with a chip per unlocked resource (icon, amount and +/s rate), the next goal as a full-width banner with a progress bar per needed resource, and Wood/Stone/Forge/Expeditions as cards in a full-width grid whose upgrades show name, cost and effect — fitting a 1280×720 desktop with no scrolling, and stacking in one column on a phone.
