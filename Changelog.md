@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The time-rehearsal sandbox now announces only the milestones a real absence would cross — never a milestone the player had already reached — and each fast-forward replaces the previous run's milestone list instead of piling onto it.
 - The wood rate shown after earning expedition maps now comes from one engine rule, so the status panel, the sandbox rehearsal and the read-state tool always match what the game actually pays.
 - Each system card's action is now a big pixel-art picture — a tree to chop, rock to mine, anvil to forge, map to send — that is the button itself: it shakes/chips/sparks/sways and floats a '+N', and the same picture appears smaller in each resource's header chip.
 - The welcome-back panel and the read-state tool now name the find an absence turned up and state plainly whether it raised your wood rate (and by how much) or was already in your collection and added nothing new.
