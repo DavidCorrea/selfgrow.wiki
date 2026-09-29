@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The stone rate shown on the page, reported by the agent read-state tool and projected by the sandbox now all come from the engine's one stone-rate rule, so changing its constants moves every display together.
 - The goal panel and the read-state tool now render the same shared goal rule, so the goal text, its progress bars and its action button can never disagree.
 - Returning players now see their next goal named at the end of the welcome-back summary, matching the goal panel.
 - The whole game now stays on one screen at 1280×720 even with every system and upgrade unlocked — cards narrow into a single grid row and long upgrade lists show the latest few with an '…and N earlier upgrades' summary.
