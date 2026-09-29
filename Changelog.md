@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- read-rules now teaches an agent the away loop — the endless away-find ladder, the two-choice away event a return of a minute or more offers, and the sandbox rehearsal of an absence — with every figure read from the engine's own rules.
 - The welcome-back panel now remembers which away option you chose, so re-opening the last return — even after a page reload — still says what you picked and what it granted, and agents can read the same choice from read-state.
 - Rehearsing an absence in the sandbox now shows the away decision that is actually waiting in your save — title and both choices — instead of inventing a different happening, and a rehearsal never spends or clears that pending choice.
 - The status panel now names any away decision a return left waiting, and Last return re-opens it, so a held choice can't be forgotten.
