@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-29
+
+- The game is now one screen: a compact header with a chip per unlocked resource (icon, amount and +/s rate), the next goal as a full-width banner with a progress bar per needed resource, and Wood/Stone/Forge/Expeditions as cards in a full-width grid whose upgrades show name, cost and effect — fitting a 1280×720 desktop with no scrolling, and stacking in one column on a phone.
+
 ## 2026-09-28
 - The welcome-back summary now says what a credited away discovery is worth — its wood/s bonus, kept for good — and the read-state tool reports the same bonus to agents, while a return that grants nothing shows no bonus line.
 - Added a Save Backup panel and matching read-save-code/restore-save agent tools, letting players copy their save as a text code and paste it back on another browser or after clearing data, with corrupted codes rejected without touching the existing save.
