@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- Rehearsing time in the sandbox now names the same away find a real absence would, and the panel shows how long was simulated, what was earned, and what was found.
 
 - The game is now one screen: a compact header with a chip per unlocked resource (icon, amount and +/s rate), the next goal as a full-width banner with a progress bar per needed resource, and Wood/Stone/Forge/Expeditions as cards in a full-width grid whose upgrades show name, cost and effect — fitting a 1280×720 desktop with no scrolling, and stacking in one column on a phone.
 
