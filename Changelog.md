@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- A return now offers a decision: the welcome-back panel shows the away event with exactly two choices, each stating what it grants, and taking one applies exactly that effect once.
 - Added a read-rules agent tool: one read now returns the game's ordered goals, every action's cost and effect, what unlocks what, and the next away find with the absence it needs — all taken from the engine's own constants so an agent can learn the game without seeing the screen.
 - Sandbox gains a one-click control that names the next away find and fast-forwards the clone by exactly the absence it needs, with a matching agent tool for the same jump (closes #1031).
 - Away finds now accumulate: every rung reached is kept in a collapsed Finds list naming each find with the wood/s it grants and showing the next locked find with the absence it needs, surviving reloads and portable save codes and readable by agents through read-state.
