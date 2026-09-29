@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The read-state tool now tells agents whether the wall can be built and whether expeditions are unlocked using the game engine's shared rules, so an agent and the page can never report different milestones.
 - Added a Last return control to the status panel that re-opens the most recent welcome-back summary (absence, earnings, find, next goal), plus a matching show-return agent action and a read-state returnAvailable field.
 - The status panel now always names the next away find and the absence length needed to earn it, so a longer wait is a distance to a named reward rather than an invisible one.
 - A return's welcome-back account now survives a reload or a restored tab until you dismiss it, so it always tells the absence you actually had instead of the seconds since the last tick.
