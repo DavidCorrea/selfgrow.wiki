@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-29
+- The welcome-back panel and the read-state tool now name the find an absence turned up and state plainly whether it raised your wood rate (and by how much) or was already in your collection and added nothing new.
 - The welcome-back summary now names the next away discovery and how long you must be away to find it, or tells you there is nothing further to find once you own them all.
 - The stone rate shown on the page, reported by the agent read-state tool and projected by the sandbox now all come from the engine's one stone-rate rule, so changing its constants moves every display together.
 - The goal panel and the read-state tool now render the same shared goal rule, so the goal text, its progress bars and its action button can never disagree.
