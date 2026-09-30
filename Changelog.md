@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-30
+- Short reloads and hidden-tab returns now show a welcome-back account of elapsed time, earnings and the next away find, instead of silently crediting a few seconds.
 - The sandbox and welcome-back panels now spread their account across two columns on a wide screen, while a phone keeps the same single readable column.
 - The Away Find status chip and the Restore Save button now show the game's own pixel-art sparkle and arrow instead of platform glyphs, so they look identical on every device.
 - The game now warns you plainly when progress cannot be saved — with a save code named as the way to keep your world — instead of losing it silently, and the warning clears as soon as saving works again.
