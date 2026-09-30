@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-30
+- Each sharpening now costs more than the last (10 wood, then rising), so the forge and expeditions become the better buy once you have a few.
 - Action buttons and the read-state tool now share one availability rule: while a return or rehearsal panel is open every action is reported unavailable and its button disabled, and both re-derive the moment the panel closes — so an agent comparing the page with read-state never finds an action offered that the page refuses.
 - A fresh save now turns up its first discovery — the Flint Shard, +0.05 wood/s — after 90 seconds of active play, announced in the status panel and visible to agents through read-state; returns away still work exactly as before.
 - Short reloads and hidden-tab returns now show a welcome-back account of elapsed time, earnings and the next away find, instead of silently crediting a few seconds.
