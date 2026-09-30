@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-09-30
+
+- The sandbox can now rehearse each option of an away-event choice and show the projected wood, stone and rate it would leave behind — without spending the real choice or touching the save.
+
 ## 2026-09-29
 - Restoring a save code now first shows what your current save holds and waits for a confirming press, so a mis-pasted code or an accidental tap can no longer silently replace your world.
 - The sandbox rehearsal panel now shows 'Total Stone Earned' beside 'Stone' (mirroring the existing 'Total Wood Earned') and its Milestones row reports only upgrade/wall/forge levels, so no word labels both the amount you hold and a lifetime total.
