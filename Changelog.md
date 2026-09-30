@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-30
+- The status bar now reads the last return at a glance — how long you were away and the wood (and stone) it gathered — in one line that survives dismissing the welcome-back panel, matches the panel and the read-state tool, and stays absent on a first visit or sub-second reload.
 - The status panel's 'Decision waiting' line is now a button that opens the held away decision's two choices, and agents can reach it with the open-away-decision action.
 - Returning after a long absence now credits the same stone as playing that span, instead of roughly double — the welcome-back panel and the sandbox agree.
 - A return can now offer a stonemason, a smith or a scout whose two-choice decision grants a wall level, a forge level or a map — offered only once that system is unlocked, with the exact grant stated on the button and rehearsable in the sandbox.
