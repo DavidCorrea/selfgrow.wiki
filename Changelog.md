@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-30
+- The Away Find status chip and the Restore Save button now show the game's own pixel-art sparkle and arrow instead of platform glyphs, so they look identical on every device.
 - The game now warns you plainly when progress cannot be saved — with a save code named as the way to keep your world — instead of losing it silently, and the warning clears as soon as saving works again.
 - The status panel and welcome-back panel now name the wood/s the next away find will add, read from the same ladder rule the game credits; agent reads report the same figure.
 
