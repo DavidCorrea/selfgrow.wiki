@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-09-30
+- The status panel's 'Decision waiting' line is now a button that opens the held away decision's two choices, and agents can reach it with the open-away-decision action.
 - Returning after a long absence now credits the same stone as playing that span, instead of roughly double — the welcome-back panel and the sandbox agree.
 - A return can now offer a stonemason, a smith or a scout whose two-choice decision grants a wall level, a forge level or a map — offered only once that system is unlocked, with the exact grant stated on the button and rehearsable in the sandbox.
 - Each sharpening now costs more than the last (10 wood, then rising), so the forge and expeditions become the better buy once you have a few.
