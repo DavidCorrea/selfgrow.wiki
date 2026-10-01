@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-01
+
+- The floating '+N' gained from a tap or craft is now dark with a light outline, so it stays readable on every bright action button instead of blending into it.
+
 ## 2026-09-30
 - The status bar now reads the last return at a glance — how long you were away and the wood (and stone) it gathered — in one line that survives dismissing the welcome-back panel, matches the panel and the read-state tool, and stays absent on a first visit or sub-second reload.
 - The status panel's 'Decision waiting' line is now a button that opens the held away decision's two choices, and agents can reach it with the open-away-decision action.
