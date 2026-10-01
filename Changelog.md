@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-01
+- The away decision after a return now scales to how long you were gone — each choice is a clear share of the haul it sits beside instead of a rounding error.
 - Time away is now always accounted for: an absence credited while the welcome-back, sandbox, or save-backup panel is open is folded into that account and shown as soon as the screen is free, so counters never rise unexplained.
 - After a return, the status line now names the find it turned up and the wood/s it added to your rate — worded exactly as the welcome-back panel does — and says plainly when nothing new was added.
 - A return now takes the first sharpen its own wood has paid for — spending just what the absence earned, opening stone for the rest of the wait, and telling you which step it took and how much wood it cost.
