@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-01
+- A waiting away decision can now be set aside — granting nothing and losing nothing — so the next absence of a minute or more can offer a fresh happening instead of repeating the same choice forever.
 - The goal panel and the welcome-back panel's Next line now say how far off the current goal is at the rate in force (e.g. '~1m 20s left', or 'Ready' once it is gathered), timed from whichever resource finishes last so it is never optimistic; agents read the same estimate as nextGoal.etaText/etaSec/ready.
 - The away decision after a return now scales to how long you were gone — each choice is a clear share of the haul it sits beside instead of a rounding error.
 - Time away is now always accounted for: an absence credited while the welcome-back, sandbox, or save-backup panel is open is folded into that account and shown as soon as the screen is free, so counters never rise unexplained.
