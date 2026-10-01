@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-01
+- A return now takes the first sharpen its own wood has paid for — spending just what the absence earned, opening stone for the rest of the wait, and telling you which step it took and how much wood it cost.
 
 - The floating '+N' gained from a tap or craft is now dark with a light outline, so it stays readable on every bright action button instead of blending into it.
 
