@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-01
+- After a return, the status line now names the find it turned up and the wood/s it added to your rate — worded exactly as the welcome-back panel does — and says plainly when nothing new was added.
 - A return now takes the first sharpen its own wood has paid for — spending just what the absence earned, opening stone for the rest of the wait, and telling you which step it took and how much wood it cost.
 
 - The floating '+N' gained from a tap or craft is now dark with a light outline, so it stays readable on every bright action button instead of blending into it.
