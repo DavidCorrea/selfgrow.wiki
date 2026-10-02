@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-02
+- A return's find or rate choice now names the world's new wood/s (and how much faster it runs than when you left) in the welcome-back panel, the status line, and the read-state tool — all from one engine rule so no surface can quote a different pace.
 - Returns now keep offering brand-new two-choice happenings past the original nine, so a regular visitor always meets a decision with a title they have not read before instead of a repeat.
 - A return's permanent wood/s choice now says what that rate is worth over the next hour, so the two away options read as comparable totals instead of a total and a rate.
 
