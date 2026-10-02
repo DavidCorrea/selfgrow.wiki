@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-02
+
+- The opening minutes now reward attention: each Gather Wood advances a new status-panel line toward the first find (Flint Shard), which is announced in the same sentence the welcome-back panel uses, while idling still accrues on the timer.
+
 ## 2026-10-01
 - A waiting away decision can now be set aside — granting nothing and losing nothing — so the next absence of a minute or more can offer a fresh happening instead of repeating the same choice forever.
 - The goal panel and the welcome-back panel's Next line now say how far off the current goal is at the rate in force (e.g. '~1m 20s left', or 'Ready' once it is gathered), timed from whichever resource finishes last so it is never optimistic; agents read the same estimate as nextGoal.etaText/etaSec/ready.
