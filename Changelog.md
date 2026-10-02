@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-02
+- Returns now keep offering brand-new two-choice happenings past the original nine, so a regular visitor always meets a decision with a title they have not read before instead of a repeat.
 - A return's permanent wood/s choice now says what that rate is worth over the next hour, so the two away options read as comparable totals instead of a total and a rate.
 
 - The opening minutes now reward attention: each Gather Wood advances a new status-panel line toward the first find (Flint Shard), which is announced in the same sentence the welcome-back panel uses, while idling still accrues on the timer.
