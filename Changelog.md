@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-03
+
+- Save codes now reveal, copy and restore even while a return's permanent-rate choice is waiting or has been taken — backup is always possible, for players and agents alike.
+
 ## 2026-10-02
 - A return's find or rate choice now names the world's new wood/s (and how much faster it runs than when you left) in the welcome-back panel, the status line, and the read-state tool — all from one engine rule so no surface can quote a different pace.
 - Returns now keep offering brand-new two-choice happenings past the original nine, so a regular visitor always meets a decision with a title they have not read before instead of a repeat.
