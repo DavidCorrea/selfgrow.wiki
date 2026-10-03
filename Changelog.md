@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-03
+- A return that finds a stronger discovery than the one you already own now states the net wood/s it added to the world and names the find it replaced, so the find line and the pace line read the same arithmetic.
 
 - Save codes now reveal, copy and restore even while a return's permanent-rate choice is waiting or has been taken — backup is always possible, for players and agents alike.
 
