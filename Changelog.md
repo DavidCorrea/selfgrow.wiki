@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-09
+- The garden now keeps growing while you are away — close the page and come back to a garden grown by all the time that passed, with a plain note saying what was earned, what form it reached and what to aim for next.
 - The garden can now plant more seeds — each one costs growth (rising with every seed) and makes the garden grow faster, with the next seed always shown as a progress meter and time away, from the page or an agent tool.
 - The garden now draws its growth as pixel art beside the readout: a logarithmic, thresholded form map (bare soil → a sprout → … → a wild garden) shown on the soil, named in a new 'Garden form' readout and in the plot description, so the picture and the numbers can never disagree.
 - Tend the soil to earn growth and start a rate that keeps the garden's number climbing on its own, shown as '+x/s' beside the total.
