@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-09
+- The garden plot now breathes — leaves sway, buds open and the pollinator drifts — drawn from the same state the numbers read, with a single static frame when reduced motion is preferred.
 - The garden now turns through winter, spring, summer and autumn, each season growing it at its own rate and a return that crosses a season boundary saying so in the welcome-back summary.
 - The garden-form line now names the next form the garden is growing into and shows a slim meter filling toward its threshold, with the same goal (nextFormName, growthToNextForm, formProgress) reported through get-state.
 - A second kind of seed, bloom: costs more, earns five times a herb and takes longer to mature, with its own button, readout, sprites, goal naming and agent tool support, and old saves migrate without losing a plant.
