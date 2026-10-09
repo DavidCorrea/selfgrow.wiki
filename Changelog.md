@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-09
+- The garden fits one screen — paragraphs replaced with labels and numbers, the readout compacted into a grid, Save & rehearsal folded away, and every number still reachable to a screen reader.
 - Titles now use Silkscreen and all other text uses Pixelify Sans, replacing the wide, hard-to-read Press Start 2P; both fonts are embedded in the page and credited under the SIL Open Font License, and the two main actions sit on one row at desktop.
 - Added a Rehearse time sandbox: open a copy of the garden and fast-forward it by an hour, a day or a month to see what time away would grow — without ever touching the real save — from the page or the agent tools.
 - The garden no longer runs out of room: when every plot holds a seed the goal becomes the next bed of soil, spending growth opens it, the plot visibly widens, and agents can open a bed and read the beds, plots and next bed's cost.
