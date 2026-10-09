@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-09
+- Titles now use Silkscreen and all other text uses Pixelify Sans, replacing the wide, hard-to-read Press Start 2P; both fonts are embedded in the page and credited under the SIL Open Font License, and the two main actions sit on one row at desktop.
 - Added a Rehearse time sandbox: open a copy of the garden and fast-forward it by an hour, a day or a month to see what time away would grow — without ever touching the real save — from the page or the agent tools.
 - The garden no longer runs out of room: when every plot holds a seed the goal becomes the next bed of soil, spending growth opens it, the plot visibly widens, and agents can open a bed and read the beds, plots and next bed's cost.
 - A planted seed now lands as a sprouting seed that matures into a grown plant after 30 seconds — only grown plants speed the garden up, so "Ungrown seeds" and "Grown plants" both change, the plot shows a sprout becoming a plant, and time away matures seeds exactly as played time would.
