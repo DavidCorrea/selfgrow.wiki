@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-09
+- Added a Rehearse time sandbox: open a copy of the garden and fast-forward it by an hour, a day or a month to see what time away would grow — without ever touching the real save — from the page or the agent tools.
 - The garden no longer runs out of room: when every plot holds a seed the goal becomes the next bed of soil, spending growth opens it, the plot visibly widens, and agents can open a bed and read the beds, plots and next bed's cost.
 - A planted seed now lands as a sprouting seed that matures into a grown plant after 30 seconds — only grown plants speed the garden up, so "Ungrown seeds" and "Grown plants" both change, the plot shows a sprout becoming a plant, and time away matures seeds exactly as played time would.
 - The garden now keeps growing while you are away — close the page and come back to a garden grown by all the time that passed, with a plain note saying what was earned, what form it reached and what to aim for next.
