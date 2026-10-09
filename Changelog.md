@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-09
+- A second kind of seed, bloom: costs more, earns five times a herb and takes longer to mature, with its own button, readout, sprites, goal naming and agent tool support, and old saves migrate without losing a plant.
 - Growth totals, rates, seed and bed costs and goal labels now read compactly (12.3K, 4.5M, 1.1B) above 10,000, so the garden stays readable at a glance however large it grows, while smaller amounts still read exactly as before.
 - A pollinator now drifts into a garden with grown plants, is drawn as a bee on the plot, and speeds growth x2 for a while before it leaves — knowable from the readout and from agents.
 - The garden fits one screen — paragraphs replaced with labels and numbers, the readout compacted into a grid, Save & rehearsal folded away, and every number still reachable to a screen reader.
