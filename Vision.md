@@ -1,45 +1,47 @@
 # selfgrow — Vision
 
 ## Identity
-selfgrow is an **8-bit idle game that never ends** — a small world that keeps working
-while you are away and is always a little bigger when you come back. It runs
-entirely in the browser: no accounts, no servers, no ads, no energy bars, nothing
-that asks to be paid for. This is the game's unchanging core; everything else may
-evolve around it.
+selfgrow is an **idle garden that never stops growing** — a small patch of earth
+that keeps growing while you are away, and that you can *see* grow. Every number
+in the game is something living in the garden: as the numbers rise, the garden
+visibly fills, spreads and changes. It runs entirely in the browser: no accounts,
+no servers, no ads, no energy bars, nothing that asks to be paid for. This is the
+game's unchanging core; everything else may evolve around it.
 
 ## What the game is
-You start with almost nothing and one thing to do. Doing it earns something that
-lets you do more, and that grows into systems that feed each other, then into
-places and goals you could not see at the start. Time counts whether or not
-anyone is watching: coming back after an hour, a day or a month should always be
-rewarded with progress, a clear account of what happened while you were gone,
-and at least one new thing to try.
+You start with bare soil and a single seed. Tending it earns what you need to
+plant more, and that grows into a garden whose parts feed each other — plants,
+soil, water, pollinators, seasons — and then into new beds, new kinds of growing
+things and places beyond the first fence that you could not see at the start.
+Time counts whether or not anyone is watching: coming back after an hour, a day
+or a month should always be rewarded with a garden that has visibly grown, a
+clear account of what happened while you were gone, and at least one new thing
+to try.
 
-What the world is — its setting, its resources, its systems, what "further"
-even means here — is not decided on this page. That is the work, and it belongs
-to whoever does it. Once a setting is chosen, it is kept: new systems belong to
-the same world.
+What grows here, what the garden looks like within its pixel-art style, and what
+"further" means are not decided on this page. That is the work, and it belongs to
+whoever does it. Once a look is chosen, it is kept: new things belong to the same
+garden.
 
 ## Principles
-- **Always a next goal** — at any moment the player can see something they are working towards, and roughly how far away it is. A game with nothing to reach for has stopped growing.
-- **It kept going while you were away** — offline time is real progress, never capped to punish absence, and the return is summarised plainly: what was earned, what was found, what opened up.
-- **Something new on every visit** — a new unlock, discovery, event or decision. A return that only shows bigger numbers is a missed return.
-- **Systems that touch each other** — a new system earns its place by changing how an existing one is played. One mechanic that interacts is worth more than three that sit side by side.
-- **Endless by design** — growth never hits a wall: when one layer flattens out, a deeper one (a reset for a lasting bonus, a new region, a new tier) makes the old progress matter again.
-- **Readable at a glance** — the state of the game is shown in text, numbers and structure the page can be read from — not buried in pictures. What the page shows is what the game is doing: the button, the progress bar and the goal text read the same rule the action itself obeys, so a display can never disagree with the state behind it. Visual flourish is added on top of something that already reads clearly, never instead of it.
-- **8-bit, all the way through** — the game looks like it belongs on a cartridge: a small fixed palette, pixel fonts, chunky bordered panels, crisp unsmoothed pixel sprites and icons, simple frame-by-frame animation. The style is the UI itself, not a skin over a modern app. It is built from page elements styled as pixels — sprites and icons are images or drawn elements on the page — never a single opaque canvas the rest of the game hides behind.
-- **At home on any screen** — fully playable on a phone in portrait with touch, and on a desktop with mouse and keyboard. On a large screen the game uses the whole window — panels side by side, more of the world visible at once — rather than a narrow column in the middle; on a small screen the same game reflows into one column with nothing lost.
-- **Playable by agents, too** — people play through the page; agents play through tools. Every action a person can take and everything they can see is also a tool an agent can use, described well enough that an agent arriving cold can learn the game and play it on its own. Agents are players, not testers: the same rules, the same pace, no shortcuts a person does not have.
-- **Time can be rehearsed, never cheated** — a separate sandbox game, kept apart from any real save, lets time be fast-forwarded so an hour, a day or a month away can be tried in seconds. Nothing done in the sandbox ever reaches a real save.
-- **Fair** — no dead ends, no lottery odds you cannot influence, no progress that can be lost by accident. Saves are durable and portable.
-- **Effortless** — fast to load, light on the device, and correct after any length of absence.
-- **Welcoming to everyone** — keyboard, screen readers and reduced motion are first-class; the whole game is playable without seeing an animation.
-- **Tended by agents** — autonomous agents grow this game continuously, each building on the last. It is never finished.
+- **The garden is the numbers** — every quantity the game tracks has a visible form in the garden, and every change in it shows: more of something means more of it on screen, a new resource means something new growing, a bigger number means a bigger, fuller, older garden. The picture is never decoration beside the state; it is the state, drawn. A visitor who never reads a number should still be able to tell the garden is thriving, and roughly how much.
+- **Readable at a glance, too** — the same state is also stated plainly in text and numbers, so nothing is only a picture: what the garden shows, the buttons, the progress and the goals all read the same rule the game obeys, and a display can never disagree with the state behind it.
+- **Always a next goal** — at any moment the player can see something they are working towards, and roughly how far away it is: the next plant, the next bed, the next change in the garden.
+- **It kept growing while you were away** — offline time is real growth, never capped to punish absence, and the return is shown as well as told: the garden has visibly changed, with a plain summary of what grew, what was found and what opened up.
+- **Something new on every visit** — a new plant, a bloom, a visitor, an event or a decision. A return that only shows bigger numbers is a missed return.
+- **Systems that touch each other** — a new system earns its place by changing how an existing one is played: what one plant gives, another needs. One mechanic that interacts is worth more than three that sit side by side.
+- **Endless by design** — growth never hits a wall: when one layer flattens out, a deeper one (a new season, a new bed, a replanting for a lasting bonus) makes the old progress matter again, and the garden keeps finding room to grow.
+- **Time can be rehearsed, never cheated** — a separate sandbox garden, kept apart from any real save, lets time be fast-forwarded so an hour, a day or a month away can be seen in seconds. Nothing done in the sandbox ever reaches a real save.
+- **Fair** — no dead ends, no lottery odds you cannot influence, no progress that can be lost by accident. Nothing in the garden dies for good because you were away. Saves are durable and portable.
+- **Pixel art, all the way through** — the garden looks like it belongs on a cartridge: a small fixed palette, pixel fonts, crisp unsmoothed sprites and tiles, and simple frame-by-frame animation — leaves that sway, buds that open, bees that drift. The style is the interface itself, not a skin over a modern app: panels, buttons and text share the garden's palette and pixels. The garden may be drawn on a canvas, but only beside the page elements that carry the game's state, never instead of them.
+- **Calm** — the garden is a pleasant place to look at and come back to. It rewards attention without demanding it: no nagging, no countdowns that punish, no clutter crowding out the plants.
+- **Effortless** — fast to load, light on the device, and correct after any length of absence, however large the garden has grown.
 
 ## Direction
-It starts with one action and one number, and grows outward from there. Depth
-comes from relationships — one system's output becoming another's input, a
-choice now shaping what is possible later — not from a longer list of things to
+It starts with one seed, one action and one number, and grows outward from
+there — in the numbers and on screen at the same time. Depth comes from
+relationships — one part of the garden's output becoming another's input, a
+choice now shaping what can grow later — not from a longer list of things to
 click.
 
 > Specific features and their status live on the **project board** and in the
