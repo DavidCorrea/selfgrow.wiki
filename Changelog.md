@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-09
+- The garden now keeps a lifetime growth total that survives a replant, shown beside the lasting bonus a replant right now would earn — and both are readable by agents.
 - The garden plot now changes with the season — winter's bare muted branches, spring blossom, summer's deep green, and autumn's turned amber foliage with fallen leaves.
 - The garden plot now breathes — leaves sway, buds open and the pollinator drifts — drawn from the same state the numbers read, with a single static frame when reduced motion is preferred.
 - The garden now turns through winter, spring, summer and autumn, each season growing it at its own rate and a return that crosses a season boundary saying so in the welcome-back summary.
