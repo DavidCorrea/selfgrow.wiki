@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-09
+- Growth totals, rates, seed and bed costs and goal labels now read compactly (12.3K, 4.5M, 1.1B) above 10,000, so the garden stays readable at a glance however large it grows, while smaller amounts still read exactly as before.
 - A pollinator now drifts into a garden with grown plants, is drawn as a bee on the plot, and speeds growth x2 for a while before it leaves — knowable from the readout and from agents.
 - The garden fits one screen — paragraphs replaced with labels and numbers, the readout compacted into a grid, Save & rehearsal folded away, and every number still reachable to a screen reader.
 - Titles now use Silkscreen and all other text uses Pixelify Sans, replacing the wide, hard-to-read Press Start 2P; both fonts are embedded in the page and credited under the SIL Open Font License, and the two main actions sit on one row at desktop.
