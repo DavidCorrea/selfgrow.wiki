@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-10
+- Returning after a long absence now visibly marks the plants that matured and any new form on the garden itself, with a labelled 'New since you left' readout that clears once you act.
 - Each grown bloom now keeps the pollinator on the plot 10s longer, up to a 2m 30s cap; the pollinator readout, return summary and agent state say how long the visit lasts and how many blooms are keeping it.
 - The garden plot now reads as one continuous patch of earth, its cells varied with furrows, damp patches, pebbles and stray weeds that change with the season.
 - On a phone the garden now opens with the plot, the next goal and the growing buttons on the first screen — the long readout moved below them, complete and one scroll away.
