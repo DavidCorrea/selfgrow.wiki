@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-10
+- The garden plot now reads as one continuous patch of earth, its cells varied with furrows, damp patches, pebbles and stray weeds that change with the season.
 - On a phone the garden now opens with the plot, the next goal and the growing buttons on the first screen — the long readout moved below them, complete and one scroll away.
 
 - The plot now fills with the garden's own growth — ground cover spreads across the soil as growth rises, so a garden with few plants and a thousand growth looks thriving instead of nearly bare.
