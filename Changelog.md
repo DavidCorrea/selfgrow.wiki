@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-10
+
+- The plot now fills with the garden's own growth — ground cover spreads across the soil as growth rises, so a garden with few plants and a thousand growth looks thriving instead of nearly bare.
+
 ## 2026-10-09
 - The garden now keeps a lifetime growth total that survives a replant, shown beside the lasting bonus a replant right now would earn — and both are readable by agents.
 - The garden plot now changes with the season — winter's bare muted branches, spring blossom, summer's deep green, and autumn's turned amber foliage with fallen leaves.
