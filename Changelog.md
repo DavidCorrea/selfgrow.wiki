@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-11
+- Each seed kind now has plant-count milestones (herb at 10/25/50, bloom at 15/30/60) that double its output the moment they're reached; each kind's row names its next milestone and how many plants remain, and the boost is derived from the plants grown, so it survives a reload or a return.
 - Screen readers now hear the garden's discrete events — a goal becoming affordable, a new form, a pollinator arriving and a return — once each, instead of the growth total and garden form being read again on every tick.
 - Time away now spends the garden's earned growth on herb seeds in every free plot and lets them mature, so returning from an absence finds a visibly taller garden; the return account names how many seeds were sown as well as how many matured, and a full garden just keeps banking.
 - Herbs now thrive in spring and blooms in summer: the year moves which seed is worth planting, each kind's boost shows in the season line and the growth rate, and a return across a season boundary says which kind's growth changed.
