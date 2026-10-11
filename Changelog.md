@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-11
+- Once a garden has grown far enough, Replant starts a fresh garden that keeps the lifetime growth and grows at a lasting bonus earned from everything the old one produced, with a plain-DOM confirmation naming exactly what resets and what is kept.
 - The garden's plant count now means the same thing everywhere — the total grown plants of both kinds — so the readout, the return account and the time-away simulation can never disagree, and a garden of only blooms reports its pollinator visit just as a herb garden does.
 
 - A fresh visit now starts growing on its own within seconds: the starting seed matures in 3s, so the garden reaches its first named form well inside half a minute, and Tend updates the growth and rate on screen immediately.
