@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-11
+
+- A fresh visit now starts growing on its own within seconds: the starting seed matures in 3s, so the garden reaches its first named form well inside half a minute, and Tend updates the growth and rate on screen immediately.
+
 ## 2026-10-10
 - Returning after a long absence now visibly marks the plants that matured and any new form on the garden itself, with a labelled 'New since you left' readout that clears once you act.
 - Each grown bloom now keeps the pollinator on the plot 10s longer, up to a 2m 30s cap; the pollinator readout, return summary and agent state say how long the visit lasts and how many blooms are keeping it.
