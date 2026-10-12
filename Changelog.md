@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-12
+- The pollinator now keeps to the year's rhythm: each season sets how often it visits and how long it stays, stated in the season and pollinator readouts and in get-state.
 - The Rehearse time sandbox can now be tended, planted and opened like the real garden: its own Tend, herb and bloom Plant buttons and Open the next bed act on the rehearsal copy, updating its readout, goal and summary and resetting back to the moment it opened, without ever touching the real garden or its save.
 
 - The pollinator row now reads as short labelled values — whether one is visiting and its boost, the visit length (and how long it stays when visiting), what each bloom adds and the maximum visit — instead of a bracketed formula to decode.
