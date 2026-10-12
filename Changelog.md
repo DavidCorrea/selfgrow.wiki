@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-12
+
+- The pollinator row now reads as short labelled values — whether one is visiting and its boost, the visit length (and how long it stays when visiting), what each bloom adds and the maximum visit — instead of a bracketed formula to decode.
+
 ## 2026-10-11
 - A fresh garden's goal now names Tend the soil and what one tend earns, and only switches to the next seed's cost and time once growth is arriving.
 - Each seed kind now has plant-count milestones (herb at 10/25/50, bloom at 15/30/60) that double its output the moment they're reached; each kind's row names its next milestone and how many plants remain, and the boost is derived from the plants grown, so it survives a reload or a return.
