@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-12
+- The next goal now shows its progress as short labelled values — growth saved against the cost, time to the next seed or bed, and time to the next plant — instead of a sentence, so the plot, actions and goal all fit a phone's first screen.
 - The garden now shows the pollinator's home: a hive on the plot whenever grown plants stand there, with the bee resting on it between visits and out working the plants, pollen in the air, during a visit — so the picture alone shows a pollinator lives here and whether it is busy now.
 - Planting a seed, opening a bed, replanting or a refused action is now spoken to a screen-reader user even while Save & rehearsal is closed, in the same words a sighted visitor reads.
 - The pollinator now keeps to the year's rhythm: each season sets how often it visits and how long it stays, stated in the season and pollinator readouts and in get-state.
