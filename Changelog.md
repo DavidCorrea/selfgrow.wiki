@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-12
+- The Season row now reads as short labelled values — the season's name, the growth it gives the garden and the kind it favours — and no longer repeats the pollinator's schedule, which the Pollinator row states on its own.
 - A growing control that cannot be used yet stays reachable and, when pressed, says why in the garden's status line — the missing growth or the full plot — instead of sitting inert.
 - The next goal now shows its progress as short labelled values — growth saved against the cost, time to the next seed or bed, and time to the next plant — instead of a sentence, so the plot, actions and goal all fit a phone's first screen.
 - The garden now shows the pollinator's home: a hive on the plot whenever grown plants stand there, with the bee resting on it between visits and out working the plants, pollen in the air, during a visit — so the picture alone shows a pollinator lives here and whether it is busy now.
