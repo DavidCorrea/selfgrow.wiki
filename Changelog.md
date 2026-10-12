@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-12
+- Planting a seed, opening a bed, replanting or a refused action is now spoken to a screen-reader user even while Save & rehearsal is closed, in the same words a sighted visitor reads.
 - The pollinator now keeps to the year's rhythm: each season sets how often it visits and how long it stays, stated in the season and pollinator readouts and in get-state.
 - The Rehearse time sandbox can now be tended, planted and opened like the real garden: its own Tend, herb and bloom Plant buttons and Open the next bed act on the rehearsal copy, updating its readout, goal and summary and resetting back to the moment it opened, without ever touching the real garden or its save.
 
