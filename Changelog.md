@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-13
+
+- The drawn garden now fills the garden card — a full-height plot on desktop, the tallest element on a phone's first screen — with the numbers sized around it.
+
 ## 2026-10-12
 - The Season row now reads as short labelled values — the season's name, the growth it gives the garden and the kind it favours — and no longer repeats the pollinator's schedule, which the Pollinator row states on its own.
 - A growing control that cannot be used yet stays reachable and, when pressed, says why in the garden's status line — the missing growth or the full plot — instead of sitting inert.
