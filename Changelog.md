@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-13
+- After time away the garden now reports what it earned, matured and sowed, any season or pollinator change, and the next goal as short label-and-value lines that fit in a couple of rows on a phone instead of one long sentence pushing the garden and its actions down the page.
 - An old garden now looks lived-in: the plot draws aged ground, a stone wall and cairns from the garden's lifetime growth, so a replanted plot keeps reading as established instead of as fresh soil.
 - Each seed, herb, bloom and the pollinator on the plot is now its own recognisable sprite, so the picture alone says what is growing and roughly how much.
 - Load save now shows what a pasted save holds beside the live garden — growth, seeds, plants, beds and lifetime — and changes nothing until you press Load now, on the page and through the import-save tool alike.
