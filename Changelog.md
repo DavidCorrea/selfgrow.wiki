@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-13
+- Load save now shows what a pasted save holds beside the live garden — growth, seeds, plants, beds and lifetime — and changes nothing until you press Load now, on the page and through the import-save tool alike.
 
 - The drawn garden now fills the garden card — a full-height plot on desktop, the tallest element on a phone's first screen — with the numbers sized around it.
 
