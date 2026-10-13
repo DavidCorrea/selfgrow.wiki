@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-13
+- A returning visitor now meets the drawn garden first, with the season and next goal it reports still on the phone's first screen; the return's facts read as labelled values beside the numbers instead of as a block over the plot.
 - The Herb and Bloom rows in the garden readout now read as short labelled values — Seeds, Plants, Per plant, Next seed, Milestone and To go — laid across the full width so each row is two lines on a phone instead of four packed ones.
 - After time away the garden now reports what it earned, matured and sowed, any season or pollinator change, and the next goal as short label-and-value lines that fit in a couple of rows on a phone instead of one long sentence pushing the garden and its actions down the page.
 - An old garden now looks lived-in: the plot draws aged ground, a stone wall and cairns from the garden's lifetime growth, so a replanted plot keeps reading as established instead of as fresh soil.
