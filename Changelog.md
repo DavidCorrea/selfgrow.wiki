@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-14
+
+- A load can be undone once: the garden a load replaced is kept, and Restore previous garden (also the restore-save tool for agents) brings it back with the same growth, seeds, plants, beds, lifetime and lasting bonus — without changing the save string.
+
 ## 2026-10-13
 - A returning visitor now meets the drawn garden first, with the season and next goal it reports still on the phone's first screen; the return's facts read as labelled values beside the numbers instead of as a block over the plot.
 - The Herb and Bloom rows in the garden readout now read as short labelled values — Seeds, Plants, Per plant, Next seed, Milestone and To go — laid across the full width so each row is two lines on a phone instead of four packed ones.
