@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-14
+- The readout now keeps a saved record of your own visit — how long it has lasted, how many plots you sowed by hand and how many times you tended — kept apart from the garden's own growth and its away-sown seeds.
 - Every plot of soil in the picture now carries its own low bed edge, and a bed whose plots are all planted is closed by a lit rim, so the drawn garden can be counted plot by plot against the 'Plots of soil' beside it.
 - The plot's ground now reads as plain earth: the soil's stray weeds, fallen autumn leaves and the low ground cover are drawn in the soil's brown tones only, so only real seeds and plants carry green, and the cover stays far shorter than a sprout.
 - A kind that has reached a plant milestone now wears a golden crown on its grown plants, so the doubled output is drawn on the plot and not only stated in the readout.
