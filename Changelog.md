@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-14
+- A return now keeps its plot marks and 'New since you left' row until you tend, plant, open a bed or press the new Dismiss control — they no longer vanish on a 30-second timer.
 
 - A load can be undone once: the garden a load replaced is kept, and Restore previous garden (also the restore-save tool for agents) brings it back with the same growth, seeds, plants, beds, lifetime and lasting bonus — without changing the save string.
 
