@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-14
+- The rehearsal panel now shows whether a pollinator is visiting and one row per kind (seeds, plants, next seed) using the garden's own labels, so a rehearsal can be sized up at a glance.
 - Plots the visitor sows by hand now carry a small standing sign — a pale board on a dark stake in the soil's own tones — so a garden they worked reads differently from one they only watched, and it clears with the plot on a replant.
 - The readout now keeps a saved record of your own visit — how long it has lasted, how many plots you sowed by hand and how many times you tended — kept apart from the garden's own growth and its away-sown seeds.
 - Every plot of soil in the picture now carries its own low bed edge, and a bed whose plots are all planted is closed by a lit rim, so the drawn garden can be counted plot by plot against the 'Plots of soil' beside it.
