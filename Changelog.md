@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-15
+- The rehearsal panel now draws the sandbox's own garden beside its values, with the live plot's renderer and palette, so fast-forwarding, tending and planting are seen, not only counted.
 
 - The replant agent tool now previews what a replant would reset and keep — and changes nothing — until a call explicitly confirms, matching the page's Replant / Keep growing confirmation.
 
