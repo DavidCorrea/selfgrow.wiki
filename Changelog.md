@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-15
+
+- The replant agent tool now previews what a replant would reset and keep — and changes nothing — until a call explicitly confirms, matching the page's Replant / Keep growing confirmation.
+
 ## 2026-10-14
 - The rehearsal panel now shows whether a pollinator is visiting and one row per kind (seeds, plants, next seed) using the garden's own labels, so a rehearsal can be sized up at a glance.
 - Plots the visitor sows by hand now carry a small standing sign — a pale board on a dark stake in the soil's own tones — so a garden they worked reads differently from one they only watched, and it clears with the plot on a replant.
