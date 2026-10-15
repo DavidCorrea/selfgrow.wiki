@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-15
+- The garden's own self-check now tests the Replant confirmation end to end: it opens the dialog and reads the lasting bonus it promises, declines it, confirms it and checks the fresh garden that results, and proves a garden below the wall is never asked at all.
 - The time rehearsal can now be closed again — a Close the rehearsal button (and a close-sandbox tool) returns the page to the real garden, and the self-check now restores every value it changed so nothing of it is left behind.
 - The rehearsal panel now draws the sandbox's own garden beside its values, with the live plot's renderer and palette, so fast-forwarding, tending and planting are seen, not only counted.
 
