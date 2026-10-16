@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-16
+
+- On a phone the drawn garden is capped and the surrounding layout tightened, so Tend the soil, both Plant buttons, Replant and the growth and garden-form numbers all share the first 390×844 screen; the desktop layout and page height are unchanged.
+
 ## 2026-10-15
 - The garden's own checks now prove the growth rate shown on the page matches the slope the garden actually earns, across seasons, plant milestones, lasting bonuses and pollinator visits.
 - The garden's own self-check now tests the Replant confirmation end to end: it opens the dialog and reads the lasting bonus it promises, declines it, confirms it and checks the fresh garden that results, and proves a garden below the wall is never asked at all.
