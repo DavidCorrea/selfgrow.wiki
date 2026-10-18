@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-18
+- The pollinator's hive now stands on its own strip of ground beside the plots instead of on the top-right plot, so every planted plot stays visible and the drawn garden can still be counted against the 'Grown plants' readout.
 - An established garden's bottom edge now reads as its own worked ground — a low retaining lip over aged earth with tier markers — rather than a fence.
 - An absence that only crossed a season boundary now leaves a still sun mark on the plot and a 'turned into <season>' note in the New since you left row, cleared by the same acknowledgement as the other return marks.
 - The garden's ground now takes its season's own tone and a small seasonal mark, so a bare or freshly planted plot tells winter, spring, summer and autumn apart at a glance.
