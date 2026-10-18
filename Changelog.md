@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-18
+
+- An opened bed's empty plots now draw as countable plots of soil — each with its own edge and a rim closing the whole bed — so the drawn garden shows the same 24 plots the readout reports.
+
 ## 2026-10-16
 
 - On a phone the drawn garden is capped and the surrounding layout tightened, so Tend the soil, both Plant buttons, Replant and the growth and garden-form numbers all share the first 390×844 screen; the desktop layout and page height are unchanged.
