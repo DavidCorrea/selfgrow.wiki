@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-18
+- The garden's ground now takes its season's own tone and a small seasonal mark, so a bare or freshly planted plot tells winter, spring, summer and autumn apart at a glance.
 
 - An opened bed's empty plots now draw as countable plots of soil — each with its own edge and a rim closing the whole bed — so the drawn garden shows the same 24 plots the readout reports.
 
