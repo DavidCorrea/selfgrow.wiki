@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-18
+- A return now marks the plots the garden sowed while you were away, drawing a distinct still sun ring around each new seed and naming them in the New since you left readout, with the same sown count reported to agents.
 - The Season and Pollinator readouts now show short labelled facts — the season's name and growth, and the pollinator's state, boost, stay, cycle, per-bloom length and cap — in the live garden and the rehearsal alike.
 - The pollinator's hive now stands on its own strip of ground beside the plots instead of on the top-right plot, so every planted plot stays visible and the drawn garden can still be counted against the 'Grown plants' readout.
 - An established garden's bottom edge now reads as its own worked ground — a low retaining lip over aged earth with tier markers — rather than a fence.
