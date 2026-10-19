@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-19
+- Tending the soil now leaves a still hoe-cut mark on the plot that grows with the 'Tended' count, so the picture and the labels tell the same story about the visitor's own hand-work.
 - The visiting pollinator now hovers beside its hive on a widened home strip, plainly a pale-winged bee, so no plot shows a bloom the 'Bloom PLANTS 0' readout does not count.
 
 - A garden with someone at the page is now drawn as tended — its ground worked and its plants standing a pixel higher — announced once as a visit, and readable as visitPresent in the readout and get-state; it returns to the untended look for a garden growing alone.
