@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-19
+
+- A garden with someone at the page is now drawn as tended — its ground worked and its plants standing a pixel higher — announced once as a visit, and readable as visitPresent in the readout and get-state; it returns to the untended look for a garden growing alone.
+
 ## 2026-10-18
 - A return now marks the plots the garden sowed while you were away, drawing a distinct still sun ring around each new seed and naming them in the New since you left readout, with the same sown count reported to agents.
 - The Season and Pollinator readouts now show short labelled facts — the season's name and growth, and the pollinator's state, boost, stay, cycle, per-bloom length and cap — in the live garden and the rehearsal alike.
