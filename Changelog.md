@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-20
+- The garden's established ground now reads as a short 'Ground' label and value beside the plot on the Lifetime growth line, matching the band drawn at the garden's foot and updating as the lifetime reaches a new tier.
 
 - The garden's 'This visit' readout now shows 'Here now: Yes/No' beside the plot, so a watching visitor is acknowledged on screen — and after tending, planting or opening a bed, the same visible facts name your hand-work, kept apart from what the garden grew alone.
 
