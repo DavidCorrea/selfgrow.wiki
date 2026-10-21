@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-21
+- The 'New since you left' row now shows each mark the plot draws — a matured plant's tick, a sown seed's ring, a new form's frame and a turned season's disc — beside the count that names it.
 - The row beside the plot is now titled 'Hand-work since replant', so a returning visitor's saved length and hand-work counts read as the garden's run since its last replant instead of as this visit, while 'Here now' stays an unmistakable fact about the present moment; get-state and the self-checks describe the three counts the same way.
 - Gardens now grow faster when watched, with a visible presence bonus readout and verification that offline growth remains unchanged.
 
