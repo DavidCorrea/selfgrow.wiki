@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-21
+- Gardens now grow faster when watched, with a visible presence bonus readout and verification that offline growth remains unchanged.
 
 - A herb plant and the Herb legend no longer draw a flower at any form or season, and the Bloom legend shows a flower only when its row actually counts a bloom, so the plot and the per-kind rows tell one story.
 
