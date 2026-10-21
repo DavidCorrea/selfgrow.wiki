@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-21
+- The row beside the plot is now titled 'Hand-work since replant', so a returning visitor's saved length and hand-work counts read as the garden's run since its last replant instead of as this visit, while 'Here now' stays an unmistakable fact about the present moment; get-state and the self-checks describe the three counts the same way.
 - Gardens now grow faster when watched, with a visible presence bonus readout and verification that offline growth remains unchanged.
 
 - A herb plant and the Herb legend no longer draw a flower at any form or season, and the Bloom legend shows a flower only when its row actually counts a bloom, so the plot and the per-kind rows tell one story.
