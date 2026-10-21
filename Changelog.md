@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-21
+
+- A herb plant and the Herb legend no longer draw a flower at any form or season, and the Bloom legend shows a flower only when its row actually counts a bloom, so the plot and the per-kind rows tell one story.
+
 ## 2026-10-20
 - The 'Sown by hand' and 'Tended' facts each now show the same sign or hoe-cut picture the plot draws, so a visitor can trace any mark on the soil to the label that counts it.
 - The garden's established ground now reads as a short 'Ground' label and value beside the plot on the Lifetime growth line, matching the band drawn at the garden's foot and updating as the lifetime reaches a new tier.
