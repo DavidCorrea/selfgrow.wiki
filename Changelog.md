@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-22
+
+- After a return, the strip's next-goal distance now reads the live garden, so it always matches the garden-form row (and get-state) as the garden keeps growing, while the absence's earned/matured/sown/season facts stay as the return's record.
+
 ## 2026-10-21
 - The ground beside the pollinator's home now carries the garden's own soil marks, aged ground and ground growth, so no bare flat band sits beside the planted beds.
 - The 'New since you left' row now shows each mark the plot draws — a matured plant's tick, a sown seed's ring, a new form's frame and a turned season's disc — beside the count that names it.
