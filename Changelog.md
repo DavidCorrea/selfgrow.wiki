@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-22
+- A plot you tend by hand now shows its hoe mark even when a plant already stands there, so the 'Tended' count matches what you can see on the soil.
 
 - After a return, the strip's next-goal distance now reads the live garden, so it always matches the garden-form row (and get-state) as the garden keeps growing, while the absence's earned/matured/sown/season facts stay as the return's record.
 
