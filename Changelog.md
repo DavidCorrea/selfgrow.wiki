@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-23
+
+- A larger garden now fills its plot panel to the edges, so growth reads as a bigger, fuller picture instead of a small patch in a brown field.
+
 ## 2026-10-22
 - A plot you tend by hand now shows its hoe mark even when a plant already stands there, so the 'Tended' count matches what you can see on the soil.
 
