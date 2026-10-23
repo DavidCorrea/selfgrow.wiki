@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-23
+- Tending the soil now hurries the nearest ungrown seed along: a hand-tended garden reaches its next plant sooner than the same garden left alone, the earlier plant is drawn on the plot, and the labelled next-plant distance drops with each tend. The Tend tool does exactly what the Tend the soil button does.
 
 - A larger garden now fills its plot panel to the edges, so growth reads as a bigger, fuller picture instead of a small patch in a brown field.
 
