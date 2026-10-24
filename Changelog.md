@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-24
+
+- The page's garden readout now stays current while the tab is hidden, so a person and an agent always read the same beds, plots, seeds and plants.
+
 ## 2026-10-23
 - Tending the soil now hurries the nearest ungrown seed along: a hand-tended garden reaches its next plant sooner than the same garden left alone, the earlier plant is drawn on the plot, and the labelled next-plant distance drops with each tend. The Tend tool does exactly what the Tend the soil button does.
 
