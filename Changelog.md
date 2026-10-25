@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-25
+- The goal line now always names a target the garden has not reached — the next seed kind, the next bed, or the next form — and shows how much growth (and roughly how long) is still needed, instead of reading 'ready' against a pegged-full bar.
 - Every bed you open now draws as its own bounded room of soil, separated from the bed before it by a clear band of open ground, so the plot counts the beds the readout reports.
 
 - The rehearsal panel now names its beds of soil and plots of soil, so the room of soil it draws can be counted against a label and an opened bed reads as one more bed and twelve more plots.
