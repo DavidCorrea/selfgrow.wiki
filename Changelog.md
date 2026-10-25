@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-25
+
+- The rehearsal panel now names its beds of soil and plots of soil, so the room of soil it draws can be counted against a label and an opened bed reads as one more bed and twelve more plots.
+
 ## 2026-10-24
 
 - The page's garden readout now stays current while the tab is hidden, so a person and an agent always read the same beds, plots, seeds and plants.
