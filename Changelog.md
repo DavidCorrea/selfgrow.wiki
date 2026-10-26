@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-26
+
+- The garden's empty soil now shows a faint silhouette of the seed the goal is saving for, in the very plot the next planting will fill — or a dashed band where the next bed will open — so the goal beside the garden and the soil in it name the same place.
+
 ## 2026-10-25
 - The goal line now always names a target the garden has not reached — the next seed kind, the next bed, or the next form — and shows how much growth (and roughly how long) is still needed, instead of reading 'ready' against a pegged-full bar.
 - Every bed you open now draws as its own bounded room of soil, separated from the bed before it by a clear band of open ground, so the plot counts the beds the readout reports.
