@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-26
+- A match now ends when a hero falls: the Play screen says plainly whether you won or lost, shows both heroes' final health, ends the log with the winning blow, and offers Play again or Back to home — all readable by agents through the match tools.
 - Start a match from your saved deck and play it turn by turn: play cards by spending energy, end your turn and watch the opponent answer, with both heroes' health, your energy, your hand, both tables and an ordered match log all as readable text — with agent tools for every move.
 - New players now start with a saved starter collection of twelve cards, shown on a Collection screen that lists each card's name, cost, attack, health and copies and can be read by agents through a list-collection tool.
 
