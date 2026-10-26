@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-26
+- Start a match from your saved deck and play it turn by turn: play cards by spending energy, end your turn and watch the opponent answer, with both heroes' health, your energy, your hand, both tables and an ordered match log all as readable text — with agent tools for every move.
 - New players now start with a saved starter collection of twelve cards, shown on a Collection screen that lists each card's name, cost, attack, health and copies and can be read by agents through a list-collection tool.
 
 - selfgrow now opens on a single card: its name, what kind of game it is, how many cards you own and how big your deck is, with Play and Collection to move on — all readable as text, by keyboard, and by an agent through get-state and show-screen.
