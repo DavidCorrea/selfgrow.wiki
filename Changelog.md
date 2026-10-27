@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The Play screen now offers a choice of opponents — Thornmere's slow thorns or Emberwake's fast strikers — and the chosen character's name, table labels, deck and opening log line follow the whole match, including one picked up later.
 - New players now open with a ready-to-play ten-card deck built from the cards they were dealt, so Play and Start match work on the first visit and the Collection becomes a place to change the deck rather than a prerequisite for playing.
 - A match you leave mid-game is saved as you play and offered back on the home screen, so continuing restores both sides' health, energy, hands, tables, decks and the match log exactly where you stopped.
 - On a laptop the whole match now fits one window: End turn and Back to home sit in a rail beside the board, the hand, both tables and the match log share the screen, and the log scrolls in its own panel instead of stretching the page.
