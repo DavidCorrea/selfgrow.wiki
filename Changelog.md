@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The card your ending turn will strike — the opponent's front card, or their hero once their table is empty — is now labelled on the board and named in the state agents read, so the game's default attack is predictable before the blow lands.
 - Paste a save code on the Collection screen to put a whole game back — with a confirmation before it replaces your cards, deck and record, and a plain refusal for any code that is not one of ours.
 - Added a Save code control on the Collection screen that reveals your whole game — every card and copy, your deck, wins, matches and record against each opponent — as one copyable text code, with a get-save-code agent tool returning the same code.
 - The deck panel now shows its total attack and total health beside the cost curve, and the get-state tool reports both, updating as cards are added or removed and staying absent for an empty deck.
