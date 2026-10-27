@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The match board is now a battlefield: your table and the opponent's table are lit playing surfaces that show a waiting card slot when empty, the opponent's hand appears as face-down card backs that grow and thin, and your deck is a stack of backs that shrinks as you draw.
 - Match cards in hand and on both tables now show the creature picture first with its name and cost/attack/health as a caption, and the repo root no longer holds stray debug scripts.
 - The Collection screen shows every card in the game, marking the ones you have not collected yet as "Not yet collected" with no deck controls, and states how many different cards you have collected out of the whole set; the list-collection tool returns that same whole set with each card's owned flag and copies held.
 - Added three new reward cards — Dewdrop Nymph, Twilight Fox and Bark Sentinel — each with its own picture in the shared art style, so every win can still be something new to collect.
