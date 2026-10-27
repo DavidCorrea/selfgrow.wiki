@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Matches are now played against Thornmere, a named opponent who brings a fixed deck of their own instead of a mirror of yours — the Play screen says who you are facing, and the cards you choose for your deck change the match.
 - A card drawn from the deck during a match now always arrives in your hand with its real name, cost, attack and health — a match holds the same complete card everywhere, so a draw can never show a blank card.
 - Cards on your table now fight the opponent's cards: each attack hits the front card of the enemy table, cards lose the health they show and leave the table when it runs out, and only once a table is empty do blows reach the hero behind it.
 - A won match now shows the earned card as its picture with its name and cost/attack/health in the result, and a loss still says plainly that nothing was earned.
