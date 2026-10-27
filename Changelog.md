@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- A won match now shows the earned card as its picture with its name and cost/attack/health in the result, and a loss still says plainly that nothing was earned.
 - The Collection screen's deck now shows each card as its picture, name and cost/attack/health, so it reads as a hand of cards instead of a list of names.
 - Cards in a match — your hand and both tables — now show the same picture they have in your collection, with cost, attack and health still on them.
 - The add/remove button on a card and the Play button in a match's hand now render at their intended smaller size instead of the big main buttons' size, and every button on the page is checked to stay at least 44px tall for a thumb.
