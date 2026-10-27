@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Each side now draws a card and gains energy at the start of its own turn, so 'Cards left in deck' means something and any deck can be played to a win or a loss.
 
 - On a phone the match now fits one screen: both heroes' health, energy, the hand and the actions all sit above a bar docked to the foot of the window, with every control still a 44px tap target — on narrow phones down to 280px wide.
 
