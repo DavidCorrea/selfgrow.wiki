@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The product's own checks now pass every run: a match's play-out is driven from a fixed shuffle and a blow is credited to the copy that was actually sent, so a green build no longer depends on how the deck happened to shuffle.
 - Cards the opponent plays on its turn now carry a "Just played" mark on the board until the next redraw, so you can see what changed without reading the log.
 - The match board now shows the opponent's energy as "X of Y" beside their hand, dropping as they play and refilling at the start of each of their turns, and agents can read both the current and maximum figures from the state.
 - The match board now prints a labelled "Ready to strike" line showing how many of your table cards will still strike when you end the turn and the total attack they hold, falling as a chosen attack spends a card and returning at the start of your next turn; the same count and total are exposed to agents.
