@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Three new growth reward cards — Budding Sapling, Sunroot Treant and Worldroot Ancient — join the set at costs 2, 4 and 6, so a growth deck has a body to play at every point in a match.
 - Cards can now grow: a card whose face says it grows gains +1 attack at the start of each of its owner's turns while it stays on the table, striking with the grown attack, showing it on the board and in the log, and reported to agents — with the new reward card Climbing Ivy.
 - Fixed a self-check that misread a normal four-card hand as a layout regression at phone widths, so correct layouts no longer block a merge.
 - New reward card Sunspear Bloom — the first card that both strikes the opponent's front card as it lands and draws you a card as it falls.
