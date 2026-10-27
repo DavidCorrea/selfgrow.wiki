@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Added a Save code control on the Collection screen that reveals your whole game — every card and copy, your deck, wins, matches and record against each opponent — as one copyable text code, with a get-save-code agent tool returning the same code.
 - The deck panel now shows its total attack and total health beside the cost curve, and the get-state tool reports both, updating as cards are added or removed and staying absent for an empty deck.
 - Added Lantern Bough and Thornback Behemoth — reward cards with fall abilities higher on the cost curve, so a deck built around trading cards away has late-game plays.
 - The card set can now be narrowed to only the cards that act when they fall, so a deck built around the fall ability can be assembled on purpose rather than by chance.
