@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The character you chose now stands on the match board: the opponent's portrait appears beside their name and health for the whole match, and the choice from the picker carries onto the table.
 - The match board now always says whose turn it is — "Your turn" or the named opponent's — and announces the change to screen readers.
 - Each opponent now shows a portrait of the character — Thornmere a hooded thorn-crowned warden, Emberwake a flame-crested herald, Mistfen a draped figure in the fen — drawn in that opponent's own colour beside its name, look and deck in the picker, with the portrait treatment added to the written art style.
 - The home screen now shows how much of the card set you have collected, 'N of M', the same figure the Collection screen reports.
