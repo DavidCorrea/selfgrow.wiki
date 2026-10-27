@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- A fight now reads on the board: the card that strikes lifts, a card that takes damage shakes as its health figure drops in place, and a card that falls visibly leaves its table — while the log still names every blow and reduced motion skips the movement.
 - A player (or agent) can now concede a match at any point before it ends — it is recorded as a match played and a loss with no card earned, the saved match is cleared so it is not offered again, and Play again deals a fresh match.
 - The Play screen now offers a choice of opponents — Thornmere's slow thorns or Emberwake's fast strikers — and the chosen character's name, table labels, deck and opening log line follow the whole match, including one picked up later.
 - New players now open with a ready-to-play ten-card deck built from the cards they were dealt, so Play and Start match work on the first visit and the Collection becomes a place to change the deck rather than a prerequisite for playing.
