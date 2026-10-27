@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The deck panel now shows its total attack and total health beside the cost curve, and the get-state tool reports both, updating as cards are added or removed and staying absent for an empty deck.
 - Added Lantern Bough and Thornback Behemoth — reward cards with fall abilities higher on the cost curve, so a deck built around trading cards away has late-game plays.
 - The card set can now be narrowed to only the cards that act when they fall, so a deck built around the fall ability can be assembled on purpose rather than by chance.
 - A fourth character joins the Play screen: Barrowmere, a grave-tender whose cheap bodies pay you back when they fall — with its own portrait, its own fixed deck and its own record to chase.
