@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Beating a new opponent now earns that opponent's signature card, so each character is a collection goal and the home screen shows what a first win against them will add.
 - The phone match self-check now fails only when the hand panel clips its own cards or the page can no longer scroll them clear of the docked action bar, instead of flagging a hand that sits a pixel behind the bar.
 - The Collection screen now opens on the deck: the save code and the restore controls fold behind one "Save and restore" section that stays one press away and is reachable through the agent tools.
 - The product's own checks now pass every run: a match's play-out is driven from a fixed shuffle and a blow is credited to the copy that was actually sent, so a green build no longer depends on how the deck happened to shuffle.
