@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The Collection screen now has an "All cards" / "Still to collect" switch that lists only the cards you have not collected yet, with the collected count still shown and the deck untouched.
 - Thornmere's deck now brings Dewdrop Nymph, so each opponent meets you with a when-played ability that suits the match it advertises — the slow warden mends, the fast ones strike.
 - Cinder Shrike and Fern Drake now read "When played: deal 1 damage to the opponent's front card" and strike as they land — hitting the opponent's front table card, or their hero once that table is empty — on the same log wording, card-fall line and hero-fall line a blow at the end of a turn uses, so a card can answer what is already on the board instead of only adding to it.
 - Cards can now mend your hero as they land: Sprout and Dewdrop Nymph read "When played: heal your hero 2" on their faces and raise your health by 2, never above 20, with the match log stating the health afterwards — and the opponent heals the same way.
