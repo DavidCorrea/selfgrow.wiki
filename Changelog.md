@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- A match you leave mid-game is saved as you play and offered back on the home screen, so continuing restores both sides' health, energy, hands, tables, decks and the match log exactly where you stopped.
 - On a laptop the whole match now fits one window: End turn and Back to home sit in a rail beside the board, the hand, both tables and the match log share the screen, and the log scrolls in its own panel instead of stretching the page.
 - The match board is now a battlefield: your table and the opponent's table are lit playing surfaces that show a waiting card slot when empty, the opponent's hand appears as face-down card backs that grow and thin, and your deck is a stack of backs that shrinks as you draw.
 - Match cards in hand and on both tables now show the creature picture first with its name and cost/attack/health as a caption, and the repo root no longer holds stray debug scripts.
