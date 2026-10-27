@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The deck panel now shows how many of its cards act when played and how many act when they fall, beside the attack and health totals, and agents can read the same two counts.
 - Beating a new opponent now earns that opponent's signature card, so each character is a collection goal and the home screen shows what a first win against them will add.
 - The phone match self-check now fails only when the hand panel clips its own cards or the page can no longer scroll them clear of the docked action bar, instead of flagging a hand that sits a pixel behind the bar.
 - The Collection screen now opens on the deck: the save code and the restore controls fold behind one "Save and restore" section that stays one press away and is reachable through the agent tools.
