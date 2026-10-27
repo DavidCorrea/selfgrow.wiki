@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Added three new reward cards — Dewdrop Nymph, Twilight Fox and Bark Sentinel — each with its own picture in the shared art style, so every win can still be something new to collect.
 - A win now adds a card you do not own yet, so the collection keeps growing — and once you own every card, the result says the set is complete instead of pretending a new card was added.
 - A deck can now hold as many copies of a card as you own (up to ten cards), with Add/Remove controls and an in-deck copy count on each owned card.
 - Direct any card on your table at a chosen card on the opponent's table — or at the opponent's hero once that table is empty — from the Play screen or the new attack tool; pressing End turn without choosing still strikes the front card as before.
