@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- A win now adds a card you do not own yet, so the collection keeps growing — and once you own every card, the result says the set is complete instead of pretending a new card was added.
 - A deck can now hold as many copies of a card as you own (up to ten cards), with Add/Remove controls and an in-deck copy count on each owned card.
 - Direct any card on your table at a chosen card on the opponent's table — or at the opponent's hero once that table is empty — from the Play screen or the new attack tool; pressing End turn without choosing still strikes the front card as before.
 - Matches are now played against Thornmere, a named opponent who brings a fixed deck of their own instead of a mirror of yours — the Play screen says who you are facing, and the cards you choose for your deck change the match.
