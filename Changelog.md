@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Two new reward creatures can be won — Gustling (cost 3) and Storm Roc (cost 6) — each clearing the opponent's table when played, with their own art in the shared style.
 - New when-played ability: Thorn Gale deals 1 damage to every card on the opponent's table at once, printed on a new reward card and usable by players and agents alike.
 - A card that draws a card or mends your hero as it lands is now marked with a foil ring on the table it landed on — visible on the board, cleared on the next action, and still shown with reduced motion.
 - The collection now offers an "Acts when played" view that lists only the cards carrying a when-played ability, so a deck can be built around one on purpose; the view composes with the cost/catalog order control and is selectable and readable through the set-collection-view and get-state tools.
