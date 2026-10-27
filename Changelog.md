@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Cards can now do something when they fall: the new Seed Pod reward card draws its owner a card the moment it leaves the table, so killing it hands the opponent a card.
 - Thornmere now carries Thorn Gale, so the sweeping clear-on-play ability can be met from the opponent's side of the table too — hold your small cards back against it, or lose them all at once.
 - Two new reward creatures can be won — Gustling (cost 3) and Storm Roc (cost 6) — each clearing the opponent's table when played, with their own art in the shared style.
 - New when-played ability: Thorn Gale deals 1 damage to every card on the opponent's table at once, printed on a new reward card and usable by players and agents alike.
