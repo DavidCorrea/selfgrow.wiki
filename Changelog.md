@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Each opponent in the Play picker now shows how many matches you have won and played against them — "No matches yet" before your first meeting and a "Beaten" mark once you have won — the result screen says when a win was your first against that opponent, and the records are saved with your progress and readable through get-state.
 - The home screen now shows the card your next win will add — its picture, name and cost/attack/health under "Next win earns" — says the set is complete once you hold every reward card, and reports the same next card through the get-state tool.
 - Choosing an opponent now shows the cards they bring: each character's fixed deck opens in the picker as ten card faces with their name, cost, attack and health, and agents read the same deck from get-state.
 - Starting a match while an unfinished one is saved now asks whether to continue that match or discard it and start fresh, on the page and through the agent tools, so a match in progress is never lost by accident.
