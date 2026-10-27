@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- A player (or agent) can now concede a match at any point before it ends — it is recorded as a match played and a loss with no card earned, the saved match is cleared so it is not offered again, and Play again deals a fresh match.
 - The Play screen now offers a choice of opponents — Thornmere's slow thorns or Emberwake's fast strikers — and the chosen character's name, table labels, deck and opening log line follow the whole match, including one picked up later.
 - New players now open with a ready-to-play ten-card deck built from the cards they were dealt, so Play and Start match work on the first visit and the Collection becomes a place to change the deck rather than a prerequisite for playing.
 - A match you leave mid-game is saved as you play and offered back on the home screen, so continuing restores both sides' health, energy, hands, tables, decks and the match log exactly where you stopped.
