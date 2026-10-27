@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Each opponent now shows a portrait of the character — Thornmere a hooded thorn-crowned warden, Emberwake a flame-crested herald, Mistfen a draped figure in the fen — drawn in that opponent's own colour beside its name, look and deck in the picker, with the portrait treatment added to the written art style.
 - The home screen now shows how much of the card set you have collected, 'N of M', the same figure the Collection screen reports.
 - The Play screen now offers three opponents to face — Mistfen joins Thornmere and Emberwake, bringing a fog-bound fen look, a reed mark in its own mist-blue accent, and a fixed ten-card deck of cheap creeping things.
 - Emberwake now plays its cheap strikers first while Thornmere holds out for its biggest body, so who you face changes how the match is played — and the match log shows it.
