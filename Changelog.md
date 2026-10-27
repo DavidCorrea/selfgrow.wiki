@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Fixed a self-check that misread a normal four-card hand as a layout regression at phone widths, so correct layouts no longer block a merge.
 - New reward card Sunspear Bloom — the first card that both strikes the opponent's front card as it lands and draws you a card as it falls.
 - The deck panel now shows how many of its cards act when played and how many act when they fall, beside the attack and health totals, and agents can read the same two counts.
 - Beating a new opponent now earns that opponent's signature card, so each character is a collection goal and the home screen shows what a first win against them will add.
