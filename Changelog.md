@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The collection's set list now offers a "Grows each turn" view showing only the cards that grow while they stay, owned and unowned alike.
 - The deck panel now shows a labelled "Grows each turn" count of how many of the deck's cards carry the growth ability, beside the when-played and when-falls counts, and get-state reports the same deckGrows number.
 - Three new growth reward cards — Budding Sapling, Sunroot Treant and Worldroot Ancient — join the set at costs 2, 4 and 6, so a growth deck has a body to play at every point in a match.
 - Cards can now grow: a card whose face says it grows gains +1 attack at the start of each of its owner's turns while it stays on the table, striking with the grown attack, showing it on the board and in the log, and reported to agents — with the new reward card Climbing Ivy.
