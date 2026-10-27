@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The Play screen's "How a match works" strip now teaches the when-played rule, so newcomers learn a played card can draw a card, heal your hero, or damage the opponent's front card — in the same words the cards print.
 - Collection cards on a phone now keep their picture, name, numbers, ability text and deck controls each in their own place, with nothing overlapping or running off-screen at the narrowest widths.
 - The Collection screen now shows a cost curve under your deck — one labelled row per energy cost, counting the cards at it, updating as you add or remove cards — and agents read the same curve from get-state.
 - Added a Collection-screen control that reads the card set by cost or in catalog order, mirrored by a set-collection-order agent tool.
