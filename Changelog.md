@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The add/remove button on a card and the Play button in a match's hand now render at their intended smaller size instead of the big main buttons' size, and every button on the page is checked to stay at least 44px tall for a thumb.
 - Every card in your collection now shows its own hand-drawn picture, all in one shared art style.
 - Each side now draws a card and gains energy at the start of its own turn, so 'Cards left in deck' means something and any deck can be played to a win or a loss.
 
