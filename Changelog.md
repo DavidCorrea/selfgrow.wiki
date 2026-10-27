@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Cards can now mend your hero as they land: Sprout and Dewdrop Nymph read "When played: heal your hero 2" on their faces and raise your health by 2, never above 20, with the match log stating the health afterwards — and the opponent heals the same way.
 - Cards can now carry an ability: Glowcap and Moon Bloom say "When played: draw a card" on their faces and draw their owner a card the moment they are played — for you and for the opponent alike, with the match log naming the card drawn.
 - Each opponent in the Play picker now shows how many matches you have won and played against them — "No matches yet" before your first meeting and a "Beaten" mark once you have won — the result screen says when a win was your first against that opponent, and the records are saved with your progress and readable through get-state.
 - The home screen now shows the card your next win will add — its picture, name and cost/attack/health under "Next win earns" — says the set is complete once you hold every reward card, and reports the same next card through the get-state tool.
