@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-27
+
+- On a phone the match now fits one screen: both heroes' health, energy, the hand and the actions all sit above a bar docked to the foot of the window, with every control still a 44px tap target — on narrow phones down to 280px wide.
+
 ## 2026-10-26
 - Finished matches are now saved: your wins and matches played appear on the home screen and beside each result, and every win adds one card from a reward pool to your collection.
 - A match now ends when a hero falls: the Play screen says plainly whether you won or lost, shows both heroes' final health, ends the log with the winning blow, and offers Play again or Back to home — all readable by agents through the match tools.
