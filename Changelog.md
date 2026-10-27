@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Cards can now carry an ability: Glowcap and Moon Bloom say "When played: draw a card" on their faces and draw their owner a card the moment they are played — for you and for the opponent alike, with the match log naming the card drawn.
 - Each opponent in the Play picker now shows how many matches you have won and played against them — "No matches yet" before your first meeting and a "Beaten" mark once you have won — the result screen says when a win was your first against that opponent, and the records are saved with your progress and readable through get-state.
 - The home screen now shows the card your next win will add — its picture, name and cost/attack/health under "Next win earns" — says the set is complete once you hold every reward card, and reports the same next card through the get-state tool.
 - Choosing an opponent now shows the cards they bring: each character's fixed deck opens in the picker as ten card faces with their name, cost, attack and health, and agents read the same deck from get-state.
