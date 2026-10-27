@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The Collection screen now shows a cost curve under your deck — one labelled row per energy cost, counting the cards at it, updating as you add or remove cards — and agents read the same curve from get-state.
 - Added a Collection-screen control that reads the card set by cost or in catalog order, mirrored by a set-collection-order agent tool.
 - The collection now marks the card your most recent win added as "Newly collected", and get-state reports it as newlyCollected; a loss or a win that only added a duplicate marks nothing.
 - The Collection screen now has an "All cards" / "Still to collect" switch that lists only the cards you have not collected yet, with the collected count still shown and the deck untouched.
