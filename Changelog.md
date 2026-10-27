@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- The collection now offers an "Acts when played" view that lists only the cards carrying a when-played ability, so a deck can be built around one on purpose; the view composes with the cost/catalog order control and is selectable and readable through the set-collection-view and get-state tools.
 - The Play screen's "How a match works" strip now teaches the when-played rule, so newcomers learn a played card can draw a card, heal your hero, or damage the opponent's front card — in the same words the cards print.
 - Collection cards on a phone now keep their picture, name, numbers, ability text and deck controls each in their own place, with nothing overlapping or running off-screen at the narrowest widths.
 - The Collection screen now shows a cost curve under your deck — one labelled row per energy cost, counting the cards at it, updating as you add or remove cards — and agents read the same curve from get-state.
