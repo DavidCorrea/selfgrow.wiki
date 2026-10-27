@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-27
+- Thornmere's deck now brings the fall-striking Whipthorn, so a player meets the fall mechanic on the opponent's side of the table and learns that killing one of its bodies costs their own front card — or their hero once their table is empty.
 - The how-a-match-works strip now tells a newcomer that some cards act when they fall, so a fallen card handing something back is something the game says rather than something a lost match teaches.
 - New fall ability and reward card: Whipthorn deals 1 damage to the opponent's front card — or its hero — the moment it leaves the table, so sweeping a board now costs something.
 - Comfrey Root joins the reward set — a card that mends your hero for 2 the moment it leaves the table, never past the 20 a hero starts with.
