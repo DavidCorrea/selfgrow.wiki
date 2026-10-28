@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- Added Twinbough, a seventh opponent whose fixed deck is built around cards that act twice, with a two-ability signature card earned by a first win.
 - The card set now has an "Acts twice" view that lists every card carrying more than one ability — owned and unowned alike — with its own "N of M collected" line, reachable by the set-collection-view tool and reported by get-state and list-collection.
 - Three new reward cards — Mire Spore (draw on play, heal on fall), Heartwood Sapling (heal on play, grows each turn) and Spearroot Colossus (strike on play and on fall) — spread across the cheap, mid and heavy cost curve.
 - The deck panel now counts the cards that mend your hero beside its when-played, when-falls and grows counts, and agents read the same count as deckMends.
