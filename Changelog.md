@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The deck panel now counts how many of its cards strike the opponent's front card as they land, shown as a "Strikes the board" row beside the other ability counts and readable by agents as deckStrikes.
 - The Collection's set list gains a "Strikes the board" view listing only the cards that hit the opponent's front card when played, with its "x of y collected" count — and agents can switch to and read that view through the collection tools.
 - Two new striking reward cards — Nibblefang Vole (cost 1) and Thorncrown Stag (cost 5) — join the set with their own card art, so a deck built around striking the board can open the first turn and close a late game.
 - The deck panel now counts its "Sweeps the table" cards beside its other ability counts, and get-state and list-collection report the same number.
