@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The deck panel now has one "Empty deck" control that asks before wiping anything, and an empty-deck agent tool lets an agent clear and rebuild a deck just as quickly.
 - Added Scrollbark, a new reward card at cost 5 that draws its owner a card when played, with its own picture in the shared art style; it is appended to the reward pool so existing saves keep their next-reward order.
 - The deck panel now counts how many of a deck's cards draw you a card, beside its other ability totals and readable by agents.
 - The Collection screen now offers a "Draws a card" view that lists only the cards whose face draws a card at play or at fall, with its own "X of Y collected" line, and agents can switch to it through the set-collection-view tool.
