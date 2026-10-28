@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- Added Breeze Wisp, a two-energy reward card that deals 1 damage to each card on the opponent's table, filling the empty cheap end of the sweeping cost curve.
 - Added Galehollow, a ninth opponent whose fixed deck is built around sweeping your whole table, with its own blue portrait, description and sweeping signature card (Storm Roc) a first win earns.
 - The Collection set list can now be narrowed to the cards that sweep the opponent's table, with a "Sweeps the table" button, a "X of Y collected" count, and agent tool support.
 - Added Quillmere, an eighth opponent whose fixed ten-card deck is built around drawing cards — its hand keeps refilling, and a first win against it earns the new draw card Scrollbark.
