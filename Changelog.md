@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-28
+
+- Fixed the fourth 'How a match works' point on the Play screen: every rule's label and its explanation now sit in boxes of their own, so the point that teaches what a card does when it is played, when it falls and while it stays growing reads as one legible label followed by its line on phone and desktop alike.
+
 ## 2026-10-27
 - The Play screen's "How a match works" strip now names growing cards alongside when-played and when-fallen ones, in the same words the cards print.
 - The collection's set list now offers a "Grows each turn" view showing only the cards that grow while they stay, owned and unowned alike.
