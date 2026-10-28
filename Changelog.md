@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- Added Galehollow, a ninth opponent whose fixed deck is built around sweeping your whole table, with its own blue portrait, description and sweeping signature card (Storm Roc) a first win earns.
 - The Collection set list can now be narrowed to the cards that sweep the opponent's table, with a "Sweeps the table" button, a "X of Y collected" count, and agent tool support.
 - Added Quillmere, an eighth opponent whose fixed ten-card deck is built around drawing cards — its hand keeps refilling, and a first win against it earns the new draw card Scrollbark.
 - The deck panel now has one "Empty deck" control that asks before wiping anything, and an empty-deck agent tool lets an agent clear and rebuild a deck just as quickly.
