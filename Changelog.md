@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The "How a match works" strip now says a card can carry more than one ability, so a newcomer meeting a two-ability card has the rule that explains it on screen.
 - The deck panel now shows an "Acts twice" count beside its other ability counts, rising as cards with more than one ability go into the deck and falling as they come out, and get-state reports the same count.
 - Added Twinbough, a seventh opponent whose fixed deck is built around cards that act twice, with a two-ability signature card earned by a first win.
 - The card set now has an "Acts twice" view that lists every card carrying more than one ability — owned and unowned alike — with its own "N of M collected" line, reachable by the set-collection-view tool and reported by get-state and list-collection.
