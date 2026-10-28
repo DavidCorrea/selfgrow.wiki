@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- Every opponent now plays the way its deck promises: Galehollow holds its gale until your table is worth sweeping, Mossheart mends only once its own hero is wounded, Twinbough reaches for cards that act twice and Emberwake for ones that strike as they land — each still named in the match log.
 - The deck panel now counts how many of its cards strike the opponent's front card as they land, shown as a "Strikes the board" row beside the other ability counts and readable by agents as deckStrikes.
 - The Collection's set list gains a "Strikes the board" view listing only the cards that hit the opponent's front card when played, with its "x of y collected" count — and agents can switch to and read that view through the collection tools.
 - Two new striking reward cards — Nibblefang Vole (cost 1) and Thorncrown Stag (cost 5) — join the set with their own card art, so a deck built around striking the board can open the first turn and close a late game.
