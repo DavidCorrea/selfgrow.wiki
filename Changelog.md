@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The deck panel now shows an "Acts twice" count beside its other ability counts, rising as cards with more than one ability go into the deck and falling as they come out, and get-state reports the same count.
 - Added Twinbough, a seventh opponent whose fixed deck is built around cards that act twice, with a two-ability signature card earned by a first win.
 - The card set now has an "Acts twice" view that lists every card carrying more than one ability — owned and unowned alike — with its own "N of M collected" line, reachable by the set-collection-view tool and reported by get-state and list-collection.
 - Three new reward cards — Mire Spore (draw on play, heal on fall), Heartwood Sapling (heal on play, grows each turn) and Spearroot Colossus (strike on play and on fall) — spread across the cheap, mid and heavy cost curve.
