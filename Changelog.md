@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The home screen's Next win earns section now names the opponent to beat when the promised card is their signature, or says any win earns it for an ordinary reward.
 - Each ability view of the card set (Acts when played, Acts when they fall, Grows each turn) now says how many of the cards it lists you already hold, e.g. "2 of 5 collected" — the same pair is readable by agents from the list-collection tool.
 - Where you stand on the home screen now counts how many opponents you have beaten out of all of them, a second goal beside the card set.
 - Each opponent's signature card now says whose signature it is in the collection, and list-collection reports the same `signatureOf` for every card.
