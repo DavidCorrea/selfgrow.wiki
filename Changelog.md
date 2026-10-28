@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The card set now has an "Acts twice" view that lists every card carrying more than one ability — owned and unowned alike — with its own "N of M collected" line, reachable by the set-collection-view tool and reported by get-state and list-collection.
 - Three new reward cards — Mire Spore (draw on play, heal on fall), Heartwood Sapling (heal on play, grows each turn) and Spearroot Colossus (strike on play and on fall) — spread across the cheap, mid and heavy cost curve.
 - The deck panel now counts the cards that mend your hero beside its when-played, when-falls and grows counts, and agents read the same count as deckMends.
 - Added Mossheart, a sixth opponent in the Play screen's picker: a bowed mender of the deep wood who plays slow, high-health bodies that mend and outlast you, bringing a fixed mending deck and the Mossheart Chalice as the card a first win against them earns.
