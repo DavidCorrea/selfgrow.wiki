@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The Collection's set list gains a "Strikes the board" view listing only the cards that hit the opponent's front card when played, with its "x of y collected" count — and agents can switch to and read that view through the collection tools.
 - Two new striking reward cards — Nibblefang Vole (cost 1) and Thorncrown Stag (cost 5) — join the set with their own card art, so a deck built around striking the board can open the first turn and close a late game.
 - The deck panel now counts its "Sweeps the table" cards beside its other ability counts, and get-state and list-collection report the same number.
 - Added Breeze Wisp, a two-energy reward card that deals 1 damage to each card on the opponent's table, filling the empty cheap end of the sweeping cost curve.
