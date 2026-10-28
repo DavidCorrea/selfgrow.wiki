@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The deck panel now counts the cards that mend your hero beside its when-played, when-falls and grows counts, and agents read the same count as deckMends.
 - Added Mossheart, a sixth opponent in the Play screen's picker: a bowed mender of the deep wood who plays slow, high-health bodies that mend and outlast you, bringing a fixed mending deck and the Mossheart Chalice as the card a first win against them earns.
 - Added a "Mends your hero" view to the Collection set list that shows only the cards which heal your hero when played, with a collected-of-total count and agent tool access.
 - Three new cards that mend your hero when played — Dewglass Moth, Mossheart Chalice and Elderheart Willow — now appear at costs 3, 4 and 6, each with its own picture and earned from wins like every other reward card.
