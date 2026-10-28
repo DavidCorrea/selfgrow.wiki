@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The add-card-to-deck and remove-card-to-deck tools now answer a refused move with a named error field like every other tool, instead of crashing, and the add example is a move that works on the starting page.
 
 - Fixed the fourth 'How a match works' point on the Play screen: every rule's label and its explanation now sit in boxes of their own, so the point that teaches what a card does when it is played, when it falls and while it stays growing reads as one legible label followed by its line on phone and desktop alike.
 
