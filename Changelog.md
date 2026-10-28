@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- Three new cards that mend your hero when played — Dewglass Moth, Mossheart Chalice and Elderheart Willow — now appear at costs 3, 4 and 6, each with its own picture and earned from wins like every other reward card.
 - The home screen's Next win earns section now names the opponent to beat when the promised card is their signature, or says any win earns it for an ordinary reward.
 - Each ability view of the card set (Acts when played, Acts when they fall, Grows each turn) now says how many of the cards it lists you already hold, e.g. "2 of 5 collected" — the same pair is readable by agents from the list-collection tool.
 - Where you stand on the home screen now counts how many opponents you have beaten out of all of them, a second goal beside the card set.
