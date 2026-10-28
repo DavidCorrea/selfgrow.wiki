@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- Added Quillmere, an eighth opponent whose fixed ten-card deck is built around drawing cards — its hand keeps refilling, and a first win against it earns the new draw card Scrollbark.
 - The deck panel now has one "Empty deck" control that asks before wiping anything, and an empty-deck agent tool lets an agent clear and rebuild a deck just as quickly.
 - Added Scrollbark, a new reward card at cost 5 that draws its owner a card when played, with its own picture in the shared art style; it is appended to the reward pool so existing saves keep their next-reward order.
 - The deck panel now counts how many of a deck's cards draw you a card, beside its other ability totals and readable by agents.
