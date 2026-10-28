@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- Where you stand on the home screen now counts how many opponents you have beaten out of all of them, a second goal beside the card set.
 - Each opponent's signature card now says whose signature it is in the collection, and list-collection reports the same `signatureOf` for every card.
 - Opening an opponent's deck in the picker now marks their signature card in words, saying a first win earns it or that it is already earned.
 - A long match no longer re-lays out the page on every log line, which also brings the product's own self-checks from ~79% of their time budget down to ~48%.
