@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The home screen now shows the deck you're about to play as its cards — picture, name and numbers — with the size still said in words.
 - Added Rootwarden, a slow rooting opponent whose fixed deck is built around growing cards, with its own portrait and a growing signature card earned by a first win.
 - The add-card-to-deck and remove-card-to-deck tools now answer a refused move with a named error field like every other tool, instead of crashing, and the add example is a move that works on the starting page.
 
