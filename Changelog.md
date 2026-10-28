@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- A running match now keeps the picker's sentence about the opponent's deck beside their health, and agents read the same wording as match.opponentDeckKind.
 - Every opponent now plays the way its deck promises: Galehollow holds its gale until your table is worth sweeping, Mossheart mends only once its own hero is wounded, Twinbough reaches for cards that act twice and Emberwake for ones that strike as they land — each still named in the match log.
 - The deck panel now counts how many of its cards strike the opponent's front card as they land, shown as a "Strikes the board" row beside the other ability counts and readable by agents as deckStrikes.
 - The Collection's set list gains a "Strikes the board" view listing only the cards that hit the opponent's front card when played, with its "x of y collected" count — and agents can switch to and read that view through the collection tools.
