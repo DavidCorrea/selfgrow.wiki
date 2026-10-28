@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- Two new striking reward cards — Nibblefang Vole (cost 1) and Thorncrown Stag (cost 5) — join the set with their own card art, so a deck built around striking the board can open the first turn and close a late game.
 - The deck panel now counts its "Sweeps the table" cards beside its other ability counts, and get-state and list-collection report the same number.
 - Added Breeze Wisp, a two-energy reward card that deals 1 damage to each card on the opponent's table, filling the empty cheap end of the sweeping cost curve.
 - Added Galehollow, a ninth opponent whose fixed deck is built around sweeping your whole table, with its own blue portrait, description and sweeping signature card (Storm Roc) a first win earns.
