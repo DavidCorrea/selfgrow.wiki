@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-28
+- The deck panel now counts how many of a deck's cards draw you a card, beside its other ability totals and readable by agents.
 - The Collection screen now offers a "Draws a card" view that lists only the cards whose face draws a card at play or at fall, with its own "X of Y collected" line, and agents can switch to it through the set-collection-view tool.
 - The "How a match works" strip now says a card can carry more than one ability, so a newcomer meeting a two-ability card has the rule that explains it on screen.
 - The deck panel now shows an "Acts twice" count beside its other ability counts, rising as cards with more than one ability go into the deck and falling as they come out, and get-state reports the same count.
