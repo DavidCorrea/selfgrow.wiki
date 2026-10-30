@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-30
+- The Collection screen's ability views can now be narrowed to only the cards you have not collected yet — press "Only what I'm missing" while looking at the sweeping, mending or any other ability list to see just what is left to earn in it.
 
 - Every card in the deck panel now has its own Remove control, so a deck can be tuned in one place and shrinks, re-curves and re-totals as you press it.
 
