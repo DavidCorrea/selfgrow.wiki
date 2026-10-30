@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-30
+
+- Every card in the deck panel now has its own Remove control, so a deck can be tuned in one place and shrinks, re-curves and re-totals as you press it.
+
 ## 2026-10-28
 - A running match now keeps the picker's sentence about the opponent's deck beside their health, and agents read the same wording as match.opponentDeckKind.
 - Every opponent now plays the way its deck promises: Galehollow holds its gale until your table is worth sweeping, Mossheart mends only once its own hero is wounded, Twinbough reaches for cards that act twice and Emberwake for ones that strike as they land — each still named in the match log.
