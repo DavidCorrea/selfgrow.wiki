@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-10-30
+- Opening an opponent's deck on the Play screen now shows how many of its cards mend, strike, sweep, draw, grow, act when played, act when they fall and act twice — the same counts your own deck panel prints — so you can see how much of a deck sweeps or mends before committing a match.
 - The Collection screen's ability views can now be narrowed to only the cards you have not collected yet — press "Only what I'm missing" while looking at the sweeping, mending or any other ability list to see just what is left to earn in it.
 
 - Every card in the deck panel now has its own Remove control, so a deck can be tuned in one place and shrinks, re-curves and re-totals as you press it.
